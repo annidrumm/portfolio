@@ -6,7 +6,9 @@
 
 [![Anni Drumm portfolio cover — Mindful Journal, Recipe Search and Influencer Finder](docs/portfolio-cover.webp)](https://annidrumm.vercel.app/)
 
-A bilingual personal portfolio built with Next.js, React and CSS. Includes a project overview, a short introduction, an about section and contact links.
+A bilingual personal portfolio built with Next.js, React and CSS.
+
+My approach to product management is shaped by my experience in healthcare, design and frontend development. I enjoy understanding what people need and turning ideas into useful digital products — a perspective I bring to my work in digital health.
 
 ## Selected projects
 
