@@ -1,8 +1,18 @@
 # Anni Drumm — Portfolio
 
-Nordic by nature. Digital by passion.
+*Nordic by nature. Digital by passion.*
+
+[**View the live portfolio — annidrumm.vercel.app**](https://annidrumm.vercel.app/)
+
+[![Anni Drumm portfolio cover — Mindful Journal, Recipe Search and Influencer Finder](docs/portfolio-cover.webp)](https://annidrumm.vercel.app/)
 
 A bilingual personal portfolio built with Next.js, React and CSS. Includes a project overview, a short introduction, an about section and contact links.
+
+## Selected projects
+
+- [Mindful Journal](https://mindful-journal-hazel.vercel.app/) — digital health and interactive prototyping
+- [Recipe Search](https://recipe-api-blush.vercel.app/) — nutrition and frontend development
+- [Influencer Finder](https://influencer-finder.vercel.app/) — design and software development
 
 ## Local development
 
@@ -21,15 +31,11 @@ npm run build
 
 Next.js exports the static site to `out/`.
 
-## Deploy on Vercel
+## Deployment
 
-1. Create a GitHub repository and upload the extracted source files at its root.
-2. In Vercel, create a new project and import that repository.
-3. Choose Next.js as the framework preset and keep the repository root as the root directory.
-4. Use the default build settings and deploy. No environment variables or API keys are required for the portfolio itself.
-5. Share the production URL from the deployed project.
+The portfolio is deployed on Vercel at [annidrumm.vercel.app](https://annidrumm.vercel.app/). No environment variables or API keys are required for the portfolio itself.
 
 The English/German preference is stored in the browser. Project covers are local static WebP images. The project demo links point to their original deployments.
 
-Copy and project details: `app/page.jsx`
-Design and responsive layout: `app/globals.css`
+- Copy and project details: `app/page.jsx`
+- Design and responsive layout: `app/globals.css`
