@@ -64,7 +64,7 @@ h2 { font-family:var(--serif); font-weight:400; font-size:clamp(36px,4vw,55px); 
 .influencer .cover { background:#210d51; }
 .recipe .cover { background:#cfe2cc; }
 .journal { grid-column:1/-1; }
-.journal .cover { background:#f9f5f2; }
+.journal .cover { background:#e9cfc7; }
 @media (min-width:900px) {
   .journal { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); }
   .journal .cover { height:auto; min-height:340px; }
