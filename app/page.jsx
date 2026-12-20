@@ -71,7 +71,7 @@ const copy = {
   en: {
     skip: 'Skip to content', work: 'Work', about: 'About', contact: 'Contact',
     introLabel: 'Hi, I’m Anni Drumm.',
-    intro: "I enjoy developing ideas further and turning them into something that helps people in everyday life. Today, my experience in nursing, design and software development comes together in digital health.",
+    intro: "I enjoy developing ideas further and turning them into something that helps people in everyday life. Today, my experience in nursing, design and software development comes together in product management for digital health applications.",
     explore: 'Explore my work', aboutLink: 'A little about me', location: 'Hamburg, Germany',
     projectsLabel: 'Selected work', projectsLead: 'Personal projects from my journey into digital products.',
     demo: 'Live demo', code: 'GitHub', newTab: 'opens in a new tab',
@@ -87,7 +87,7 @@ const copy = {
   de: {
     skip: 'Zum Inhalt springen', work: 'Projekte', about: 'Über mich', contact: 'Kontakt',
     introLabel: 'Hi, ich bin Anni Drumm.',
-    intro: "Ich mag es, Ideen weiterzudenken und daraus etwas zu entwickeln, das Menschen im Alltag hilft. Im Bereich Digital Health kommen heute meine Erfahrungen aus der Pflege, dem Design und der Softwareentwicklung zusammen.",
+    intro: "Ich mag es, Ideen weiterzudenken und daraus etwas zu entwickeln, das Menschen im Alltag hilft. Im Produktmanagement für digitale Gesundheitsanwendungen kommen heute meine Erfahrungen aus der Pflege, dem Design und der Softwareentwicklung zusammen.",
     explore: 'Meine Projekte ansehen', aboutLink: 'Ein bisschen über mich', location: 'Hamburg, Deutschland',
     projectsLabel: 'Ausgewählte Projekte', projectsLead: 'Persönliche Projekte aus meinem Weg in die digitale Produktentwicklung.',
     demo: 'Live-Demo', code: 'GitHub', newTab: 'öffnet sich in einem neuen Tab',
