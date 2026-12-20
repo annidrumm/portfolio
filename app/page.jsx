@@ -7,21 +7,6 @@ const links = {
 };
 const projects = [
   {
-    name: 'Mindful Journal',
-    cover: '/projects/mindful-journal-2026.webp',
-    coverWidth: 1344, coverHeight: 1170,
-    alt: { en: 'Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background', de: 'Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund' },
-    type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
-    description: {
-      en: 'A digital journal designed to help people become more aware of their wellbeing. The interactive prototype combines short check-ins, personal reflection and mindfulness breaks – without performance pressure.',
-      de: 'Ein digitales Journal, das Menschen dabei unterstützen soll, ihr Wohlbefinden bewusster wahrzunehmen. Der interaktive Prototyp verbindet kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen – ohne Leistungsdruck.',
-    },
-    stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
-    url: 'https://my-mindful-journal.vercel.app/',
-    repo: 'https://github.com/annidrumm/mindful-journal',
-    style: 'journal',
-  },
-  {
     name: 'Health in Minutes',
     cover: '/projects/health-in-minutes-2026.webp',
     coverWidth: 1341, coverHeight: 1173,
@@ -35,6 +20,21 @@ const projects = [
     url: 'https://health-in-minutes.vercel.app/',
     repo: 'https://github.com/annidrumm/health-in-minutes',
     style: 'health',
+  },
+  {
+    name: 'Mindful Journal',
+    cover: '/projects/mindful-journal-2026.webp',
+    coverWidth: 1344, coverHeight: 1170,
+    alt: { en: 'Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background', de: 'Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund' },
+    type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
+    description: {
+      en: 'A digital journal designed to help people become more aware of their wellbeing. The interactive prototype combines short check-ins, personal reflection and mindfulness breaks – without performance pressure.',
+      de: 'Ein digitales Journal, das Menschen dabei unterstützen soll, ihr Wohlbefinden bewusster wahrzunehmen. Der interaktive Prototyp verbindet kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen – ohne Leistungsdruck.',
+    },
+    stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
+    url: 'https://my-mindful-journal.vercel.app/',
+    repo: 'https://github.com/annidrumm/mindful-journal',
+    style: 'journal',
   },
   {
     name: 'Recipe Search',
