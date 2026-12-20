@@ -31,7 +31,7 @@ const projects = [
       de: 'Eine Anwendung, die die Rezeptsuche im Alltag erleichtern soll. Zutaten, Zubereitungszeiten und Portionsangaben werden übersichtlich aufbereitet, damit Nutzer leichter passende Rezepte finden können.',
     },
     stack: ['React', 'JavaScript', 'REST API', 'CSS Modules'],
-    url: 'https://recipe-api-blush.vercel.app/',
+    url: 'https://daily-recipe-search.vercel.app/',
     repo: 'https://github.com/annidrumm/recipe-api',
     style: 'recipe',
     coverWidth: 1344, coverHeight: 1170,
