@@ -13,7 +13,7 @@ My approach to product management is shaped by my experience in healthcare, desi
 ## Selected projects
 
 - [Mindful Journal](https://my-mindful-journal.vercel.app/) — digital health and interactive prototyping
-- [Recipe Search](https://recipe-api-blush.vercel.app/) — nutrition and frontend development
+- [Recipe Search](https://daily-recipe-search.vercel.app/) — nutrition and frontend development
 - [Influencer Finder](https://influencer-finder.vercel.app/) — design and software development
 
 ## Local development
