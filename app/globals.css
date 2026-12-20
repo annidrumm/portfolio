@@ -63,17 +63,8 @@ h2 { font-family:var(--serif); font-weight:400; font-size:clamp(36px,4vw,55px); 
 .cover:hover img { transform:scale(1.015); }
 .influencer .cover { background:#210d51; }
 .recipe .cover { background:#cfe2cc; }
-.journal { grid-column:1/-1; }
 .journal .cover { background:#e9cfc7; }
-@media (min-width:900px) {
-  .journal { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr); }
-  .journal .cover { height:auto; min-height:340px; }
-  .journal .project-content { justify-content:center; padding:32px; border-left:1px solid var(--line); }
-  .journal .project-description { flex:0 1 auto; }
-}
-@media (min-width:681px) and (max-width:899px) {
-  .journal .cover { height:clamp(300px,50vw,420px); }
-}
+.health .cover { background:#cdddeb; }
 .project-content { display:flex; flex-direction:column; flex:1; padding:27px 28px 29px; }
 .project-type { font-size:13px; letter-spacing:.01em; font-weight:600; color:var(--green); margin-bottom:10px; }
 h3 { font-family:var(--sans); font-weight:650; font-size:28px; letter-spacing:-.045em; line-height:1.2; margin-bottom:11px; }

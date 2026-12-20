@@ -22,6 +22,21 @@ const projects = [
     style: 'journal',
   },
   {
+    name: 'Health in Minutes',
+    cover: '/projects/health-in-minutes-2026.webp',
+    coverWidth: 1341, coverHeight: 1173,
+    alt: { en: 'Illustrated Health in Minutes cover with health learning topics and personal learning progress on a dusty blue background', de: 'Illustriertes Health-in-Minutes-Cover mit Gesundheitsthemen und persönlichem Lernfortschritt auf staubblauem Hintergrund' },
+    type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
+    description: {
+      en: 'An interactive prototype designed to make health knowledge more accessible through short learning units. It focuses on clear navigation, self-paced learning and an easy-to-understand overview of learning progress.',
+      de: 'Ein interaktiver Prototyp, der Gesundheitswissen durch kurze Lerneinheiten leichter zugänglich machen soll. Im Mittelpunkt stehen eine verständliche Nutzerführung, selbstbestimmtes Lernen und ein übersichtlicher Lernfortschritt.',
+    },
+    stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
+    url: 'https://health-in-minutes.vercel.app/',
+    repo: 'https://github.com/annidrumm/health-in-minutes',
+    style: 'health',
+  },
+  {
     name: 'Recipe Search',
     cover: '/projects/recipe-search-2026.webp',
     alt: { en: 'Minimalist Recipe Search cover with three illustrated recipe cards showing cooking times and ingredient links', de: 'Minimalistisches Recipe-Search-Cover mit drei illustrierten Rezeptkarten, Zubereitungszeiten und Zutatenansicht' },
