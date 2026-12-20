@@ -17,7 +17,7 @@ const projects = [
       de: 'Ein digitales Journal, das Menschen dabei unterstützen soll, ihr Wohlbefinden bewusster wahrzunehmen. Der interaktive Prototyp verbindet kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen – ohne Leistungsdruck.',
     },
     stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
-    url: 'https://mindful-journal-hazel.vercel.app/',
+    url: 'https://my-mindful-journal.vercel.app/',
     repo: 'https://github.com/annidrumm/mindful-journal',
     style: 'journal',
   },
