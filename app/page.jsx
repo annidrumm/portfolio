@@ -13,8 +13,8 @@ const projects = [
     alt: { en: 'Illustrated Health in Minutes cover with health learning topics and personal learning progress on a dusty blue background', de: 'Illustriertes Health-in-Minutes-Cover mit Gesundheitsthemen und persönlichem Lernfortschritt auf staubblauem Hintergrund' },
     type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
     description: {
-      en: 'A personal product concept exploring how health knowledge can become more accessible through short learning units. The interactive prototype focuses on clear navigation, self-paced learning and visible progress.',
-      de: 'Ein persönliches Produktkonzept, das Gesundheitswissen durch kurze Lerneinheiten zugänglicher machen soll. Der interaktive Prototyp setzt auf eine verständliche Nutzerführung, selbstbestimmtes Lernen und einen sichtbaren Lernfortschritt.',
+      en: 'Health knowledge in small, everyday learning units. The interactive prototype makes it easier to explore health topics at your own pace, with clear navigation and a simple overview of learning progress.',
+      de: 'Gesundheitswissen in kleinen, alltagstauglichen Lerneinheiten. Der interaktive Prototyp lädt dazu ein, Gesundheitsthemen im eigenen Tempo zu entdecken – mit klarer Navigation und einem übersichtlichen Lernfortschritt.',
     },
     stack: ['Digital Health', 'Product Concept', 'Health Literacy', 'UX/UI', 'Prototyping'],
     url: 'https://health-in-minutes.vercel.app/',
@@ -28,8 +28,8 @@ const projects = [
     alt: { en: 'Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background', de: 'Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund' },
     type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
     description: {
-      en: 'A personal product concept exploring how digital tools can support greater awareness of wellbeing. The interactive journal combines quick check-ins, reflection and small moments of mindfulness – without performance pressure.',
-      de: 'Ein persönliches Produktkonzept, das Menschen dabei unterstützen soll, ihr Wohlbefinden bewusster wahrzunehmen. Das interaktive Journal verbindet kurze Check-ins, Reflexion und kleine Achtsamkeitsmomente – ganz ohne Leistungsdruck.',
+      en: 'A digital journal for taking a moment for yourself. Short check-ins, personal reflection and mindfulness breaks encourage greater awareness of everyday wellbeing – without performance pressure.',
+      de: 'Ein digitales Journal für kleine Auszeiten im Alltag. Kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen laden dazu ein, das eigene Wohlbefinden bewusster wahrzunehmen – ganz ohne Leistungsdruck.',
     },
     stack: ['Digital Health', 'Wellbeing', 'Product Concept', 'UX/UI', 'Prototyping'],
     url: 'https://my-mindful-journal.vercel.app/',
