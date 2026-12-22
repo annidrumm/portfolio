@@ -100,7 +100,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "Interactive prototype with fictional learning progress available only during the current session. It provides health education, not individual medical advice."
+          "The live demo lets you explore different stages of learning using fictional data. Learning progress is available only during the current session. The content is for health education and does not replace individual medical advice."
         ]
       ]
     },
@@ -135,7 +135,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Interaktiver Prototyp mit fiktiven Lerndaten, die nur für die aktuelle Sitzung verfügbar sind. Er dient der Wissensvermittlung und ersetzt keine individuelle medizinische Beratung."
+          "Die Live-Demo ermöglicht es, verschiedene Lernstände anhand fiktiver Daten zu erkunden. Der Lernfortschritt bleibt auf die aktuelle Sitzung beschränkt. Die Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
         ]
       ]
     }
@@ -172,7 +172,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "Interactive prototype with fictional journal entries. Changes are session-only and reset when switching demo scenarios."
+          "Explore different usage scenarios with fictional journal entries. Changes are kept only for the current session and reset when switching scenarios."
         ]
       ]
     },
@@ -207,7 +207,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Interaktiver Prototyp mit fiktiven Journaleinträgen. Änderungen bleiben auf die aktuelle Sitzung beschränkt und werden beim Szenariowechsel zurückgesetzt."
+          "Anhand fiktiver Journaleinträge lassen sich verschiedene Nutzungsszenarien ausprobieren. Änderungen werden nur für die aktuelle Sitzung vorgehalten und beim Szenariowechsel zurückgesetzt."
         ]
       ]
     }
