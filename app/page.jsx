@@ -322,12 +322,18 @@ export default function Portfolio() {
             </div>
           </div>
           <div className="hero-bottom">
-            <span className="hero-keywords" lang="en">
-              <span>Digital Health</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>Project &amp; Product Management</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>UX/UI Design</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>Frontend Development</span>
-            </span>
+            <div className="hero-keywords" lang="en">
+              <span className="keyword-group">
+                <span>Digital Health</span>
+                <span className="small-separator" aria-hidden="true">·</span>
+                <span>Product &amp; Project Management</span>
+              </span>
+              <span className="keyword-group">
+                <span>UX/UI Design</span>
+                <span className="small-separator" aria-hidden="true">·</span>
+                <span>Frontend Development</span>
+              </span>
+            </div>
           </div>
         </section>
 
@@ -351,7 +357,7 @@ export default function Portfolio() {
                   <div className="project-actions">
                     <External className="button primary" href={p.url} label={p.name+' — '+t.demo+' ('+t.newTab+')'}>{t.demo}</External>
                     <External className="button secondary" href={p.repo} label={p.name+' — GitHub ('+t.newTab+')'}>{t.code}</External>
-                    {caseStudies[p.style] && <button type="button" className="button secondary case-button" aria-haspopup="dialog" aria-label={p.name+' — '+t.caseLabel} onClick={e=>openCase(p.style,e.currentTarget)}>{t.caseLabel} <span aria-hidden="true">↗</span></button>}
+                    {caseStudies[p.style] && <button type="button" className="button secondary" aria-haspopup="dialog" aria-label={p.name+' — '+t.caseLabel} onClick={e=>openCase(p.style,e.currentTarget)}>{t.caseLabel}</button>}
                   </div>
                 </div>
               </article>
