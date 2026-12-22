@@ -12,10 +12,12 @@ My approach to product management is shaped by my experience in healthcare, desi
 
 ## Selected projects
 
-- [Health in Minutes](https://health-in-minutes.vercel.app/) — health literacy, microlearning and user-centred product design
-- [Mindful Journal](https://my-mindful-journal.vercel.app/) — digital health and interactive prototyping
-- [Recipe Search](https://daily-recipe-search.vercel.app/) — nutrition and frontend development
-- [Influencer Finder](https://influencer-finder.vercel.app/) — design and software development
+- [Health in Minutes](https://health-in-minutes.vercel.app/) — digital health, health literacy and microlearning ([source](https://github.com/annidrumm/health-in-minutes))
+- [Mindful Journal](https://my-mindful-journal.vercel.app/) — digital health, everyday wellbeing and reflective design ([source](https://github.com/annidrumm/mindful-journal))
+- [Recipe Search](https://daily-recipe-search.vercel.app/) — responsive frontend development and recipe data from a REST API ([source](https://github.com/annidrumm/recipe-api))
+- [Influencer Finder](https://influencer-finder.vercel.app/) — mobile-first product concept, design and development ([source](https://github.com/annidrumm/influencer-finder))
+
+Health in Minutes and Mindful Journal also have short case studies in English and German. They explain the product challenge, intended audience, priorities, design decisions, proposed next steps and prototype scope. Each project links directly to its live demo and source code.
 
 ## Local development
 
@@ -38,7 +40,7 @@ Next.js exports the static site to `out/`.
 
 The portfolio is deployed on Vercel at [annidrumm.vercel.app](https://annidrumm.vercel.app/). No environment variables or API keys are required for the portfolio itself.
 
-The English/German preference is stored in the browser. Project covers are local static WebP images. The project demo links point to their original deployments.
+The English/German preference is stored in the browser. Project covers are local static WebP images. The project demo links point to their original deployments. Case studies open as native dialogs with keyboard focus management within the portfolio, rather than external pages.
 
 - Copy and project details: `app/page.jsx`
 - Design and responsive layout: `app/globals.css`

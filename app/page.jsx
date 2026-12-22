@@ -1,5 +1,5 @@
 'use client';
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 
 const links = {
   linkedin: 'https://www.linkedin.com/in/annidrumm',
@@ -13,10 +13,10 @@ const projects = [
     alt: { en: 'Illustrated Health in Minutes cover with health learning topics and personal learning progress on a dusty blue background', de: 'Illustriertes Health-in-Minutes-Cover mit Gesundheitsthemen und persönlichem Lernfortschritt auf staubblauem Hintergrund' },
     type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
     description: {
-      en: 'An interactive prototype designed to make health knowledge more accessible through short learning units. It focuses on clear navigation, self-paced learning and an easy-to-understand overview of learning progress.',
-      de: 'Ein interaktiver Prototyp, der Gesundheitswissen durch kurze Lerneinheiten leichter zugänglich machen soll. Im Mittelpunkt stehen eine verständliche Nutzerführung, selbstbestimmtes Lernen und ein übersichtlicher Lernfortschritt.',
+      en: 'Health knowledge in small, everyday learning units. The interactive prototype makes it easier to explore health topics at your own pace, with clear navigation and a simple overview of learning progress.',
+      de: 'Gesundheitswissen in kleinen, alltagstauglichen Lerneinheiten. Der interaktive Prototyp lädt dazu ein, Gesundheitsthemen im eigenen Tempo zu entdecken – mit klarer Navigation und einem übersichtlichen Lernfortschritt.',
     },
-    stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
+    stack: ['Digital Health', 'Product Concept', 'Health Literacy', 'UX/UI', 'Prototyping'],
     url: 'https://health-in-minutes.vercel.app/',
     repo: 'https://github.com/annidrumm/health-in-minutes',
     style: 'health',
@@ -28,10 +28,10 @@ const projects = [
     alt: { en: 'Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background', de: 'Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund' },
     type: { en: 'Digital Health · Product Concept & Prototyping', de: 'Digital Health · Produktkonzept & Prototyping' },
     description: {
-      en: 'A digital journal designed to help people become more aware of their wellbeing. The interactive prototype combines short check-ins, personal reflection and mindfulness breaks – without performance pressure.',
-      de: 'Ein digitales Journal, das Menschen dabei unterstützen soll, ihr Wohlbefinden bewusster wahrzunehmen. Der interaktive Prototyp verbindet kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen – ohne Leistungsdruck.',
+      en: 'A digital journal for taking a moment for yourself. Short check-ins, personal reflection and mindfulness breaks encourage greater awareness of everyday wellbeing – without performance pressure.',
+      de: 'Ein digitales Journal für kleine Auszeiten im Alltag. Kurze Check-ins, persönliche Reflexion und Achtsamkeitspausen laden dazu ein, das eigene Wohlbefinden bewusster wahrzunehmen – ganz ohne Leistungsdruck.',
     },
-    stack: ['HTML', 'CSS', 'JavaScript', 'UX/UI', 'Prototyping'],
+    stack: ['Digital Health', 'Wellbeing', 'Product Concept', 'UX/UI', 'Prototyping'],
     url: 'https://my-mindful-journal.vercel.app/',
     repo: 'https://github.com/annidrumm/mindful-journal',
     style: 'journal',
@@ -42,10 +42,10 @@ const projects = [
     alt: { en: 'Minimalist Recipe Search cover with three illustrated recipe cards showing cooking times and ingredient links', de: 'Minimalistisches Recipe-Search-Cover mit drei illustrierten Rezeptkarten, Zubereitungszeiten und Zutatenansicht' },
     type: { en: 'Personal development project', de: 'Eigenes Entwicklungsprojekt' },
     description: {
-      en: 'An application designed to simplify everyday recipe discovery. Ingredients, cooking times and serving information are presented clearly to help users find recipes that suit their needs.',
-      de: 'Eine Anwendung, die die Rezeptsuche im Alltag erleichtern soll. Zutaten, Zubereitungszeiten und Portionsangaben werden übersichtlich aufbereitet, damit Nutzer leichter passende Rezepte finden können.',
+      en: 'A responsive web application that makes everyday recipe discovery easier. The project connects recipe data from an external API with a clear interface for ingredients, cooking times and servings.',
+      de: 'Eine responsive Webanwendung, die die Rezeptsuche im Alltag erleichtert. Das Projekt verbindet Rezeptdaten aus einer externen API mit einer übersichtlichen Darstellung von Zutaten, Zubereitungszeiten und Portionsangaben.',
     },
-    stack: ['React', 'JavaScript', 'REST API', 'CSS Modules'],
+    stack: ['Frontend Development', 'React', 'REST API', 'Responsive Design'],
     url: 'https://daily-recipe-search.vercel.app/',
     repo: 'https://github.com/annidrumm/recipe-api',
     style: 'recipe',
@@ -57,16 +57,162 @@ const projects = [
     alt: { en: 'Illustrated Influencer Finder cover with welcome and discover creator screens on a violet background', de: 'Illustriertes Influencer-Finder-Cover mit Start- und Creator-Suchansicht vor violettem Hintergrund' },
     type: { en: 'Final project · 2020', de: 'Abschlussprojekt · 2020' },
     description: {
-      en: 'A mobile-first application designed to help brands discover relevant creators. Developed from concept to design and implementation as my final project, and refined later on.',
-      de: 'Eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Von der Idee über das Design bis zur Entwicklung entstand sie als mein Abschlussprojekt und wurde später weiterentwickelt.',
+      en: 'From the first idea through design to implementation: a mobile-first application that helps brands discover relevant creators. Originally developed as my final project and refined later on.',
+      de: 'Von der ersten Idee über das Design bis zur technischen Umsetzung: eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Sie entstand als mein Abschlussprojekt und wurde später weiterentwickelt.',
     },
-    stack: ['React', 'JavaScript', 'React Router', 'Styled Components', 'Adobe XD', 'UX/UI'],
+    stack: ['Product Concept', 'Mobile First', 'UX/UI', 'React', 'Adobe XD'],
     url: 'https://influencer-finder.vercel.app',
     repo: 'https://github.com/annidrumm/influencer-finder',
     style: 'influencer',
     coverWidth: 1338, coverHeight: 1175,
   },
 ];
+const caseStudies = {
+  "health": {
+    "en": {
+      "title": "Health in Minutes",
+      "intro": "Making health knowledge easier to explore, one small learning step at a time.",
+      "sections": [
+        [
+          "The challenge",
+          "Health information can feel overwhelming. I wanted to explore how short, clearly structured learning units might make it easier to get started."
+        ],
+        [
+          "Who it is for",
+          "People who want to understand everyday health topics in their own time, without committing to a lengthy course."
+        ],
+        [
+          "What I prioritised",
+          [
+            "Short lessons on sleep, stress and everyday movement",
+            "Optional knowledge checks",
+            "A clear overview of learning progress",
+            "Three demo states: getting started, in progress and completed"
+          ]
+        ],
+        [
+          "Product decisions",
+          "I kept the scope focused on learning and orientation rather than adding social features or a points system. In the prototype, I refined the navigation, course library and progress indicators to make different learning states understandable."
+        ],
+        [
+          "Next steps",
+          "Test whether people can find and start a lesson without guidance, understand the content and return to it later. Completion, perceived clarity and qualitative feedback could guide the next iteration."
+        ],
+        [
+          "About the prototype",
+          "The live demo lets you explore different stages of learning using fictional data. Learning progress is available only during the current session. The content is for health education and does not replace individual medical advice."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Health in Minutes",
+      "intro": "Gesundheitswissen verständlich entdecken – in kleinen Schritten.",
+      "sections": [
+        [
+          "Die Herausforderung",
+          "Gesundheitsinformationen können schnell unübersichtlich werden. Ich wollte herausfinden, wie kurze, klar strukturierte Lerneinheiten den Einstieg erleichtern könnten."
+        ],
+        [
+          "Für wen?",
+          "Menschen, die sich im eigenen Tempo mit Gesundheitsthemen beschäftigen möchten, ohne einen umfangreichen Kurs absolvieren zu müssen."
+        ],
+        [
+          "Was ich priorisiert habe",
+          [
+            "Kurze Lerneinheiten zu Schlaf, Stress und Alltagsbewegung",
+            "Optionale Wissensabfragen",
+            "Eine klare Übersicht des Lernfortschritts",
+            "Drei Demo-Zustände: Einstieg, laufende und abgeschlossene Kurse"
+          ]
+        ],
+        [
+          "Produktentscheidungen",
+          "Ich habe den Umfang auf Lernen und Orientierung fokussiert, statt soziale Funktionen oder ein Punktesystem zu ergänzen. Im Prototyp habe ich Navigation, Kursübersicht und Fortschrittsanzeigen weiterentwickelt, um die unterschiedlichen Lernzustände verständlich zu machen."
+        ],
+        [
+          "Nächste Schritte",
+          "Können Menschen eine Lerneinheit eigenständig finden, die Inhalte verstehen und später weiterlernen? Abschlussraten, wahrgenommene Verständlichkeit und qualitatives Feedback könnten die nächste Iteration unterstützen."
+        ],
+        [
+          "Zum Prototyp",
+          "Die Live-Demo ermöglicht es, verschiedene Lernstände anhand fiktiver Daten zu erkunden. Der Lernfortschritt bleibt auf die aktuelle Sitzung beschränkt. Die Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
+        ]
+      ]
+    }
+  },
+  "journal": {
+    "en": {
+      "title": "Mindful Journal",
+      "intro": "A quiet space for everyday reflection – without pressure to perform.",
+      "sections": [
+        [
+          "The challenge",
+          "Daily life can leave little room for reflection. I wanted to explore a simple digital experience that encourages people to notice how they feel."
+        ],
+        [
+          "Who it is for",
+          "People curious about their everyday wellbeing who want a low-effort way to pause and reflect."
+        ],
+        [
+          "What I prioritised",
+          [
+            "Short mood and energy check-ins",
+            "Personal journal entries and reflection",
+            "A one-minute mindfulness pause",
+            "A simple overview of wellbeing over time"
+          ]
+        ],
+        [
+          "Product decisions",
+          "Rather than scores or streaks, I focused on reflection and a calm interface. Three demo states show how the experience changes from a welcoming empty state to initial entries and a longer-term overview."
+        ],
+        [
+          "Next steps",
+          "Find out whether the first check-in is easy to understand and whether the overview supports reflection without creating pressure. Before a real launch, explore privacy, data minimisation and secure handling of personal information."
+        ],
+        [
+          "About the prototype",
+          "Explore different usage scenarios with fictional journal entries. Changes are kept only for the current session and reset when switching scenarios."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Mindful Journal",
+      "intro": "Ein ruhiger Ort für kleine Momente der Selbstreflexion – ohne Leistungsdruck.",
+      "sections": [
+        [
+          "Die Herausforderung",
+          "Im Alltag bleibt oft wenig Raum für Selbstreflexion. Ich wollte erkunden, wie ein einfaches digitales Angebot Menschen dazu einladen kann, ihr Wohlbefinden bewusster wahrzunehmen."
+        ],
+        [
+          "Für wen?",
+          "Menschen, die neugierig auf ihr eigenes Wohlbefinden sind und unkompliziert innehalten und reflektieren möchten."
+        ],
+        [
+          "Was ich priorisiert habe",
+          [
+            "Kurze Check-ins zu Stimmung und Energie",
+            "Persönliche Journaleinträge und Reflexion",
+            "Eine einminütige Achtsamkeitspause",
+            "Eine einfache Übersicht des Wohlbefindens im Zeitverlauf"
+          ]
+        ],
+        [
+          "Produktentscheidungen",
+          "Statt Punktesystemen oder Erfolgsserien stehen Selbstreflexion und eine ruhige Nutzeroberfläche im Mittelpunkt. Drei Demo-Zustände zeigen den Übergang vom Einstieg über erste Einträge bis zu einer längerfristigen Übersicht."
+        ],
+        [
+          "Nächste Schritte",
+          "Ist der erste Check-in verständlich? Unterstützt die Übersicht bei der Reflexion, ohne zusätzlichen Druck aufzubauen? Vor einem realen Produktstart wären Datenschutz, Datensparsamkeit und der sichere Umgang mit persönlichen Informationen zu klären."
+        ],
+        [
+          "Zum Prototyp",
+          "Anhand fiktiver Journaleinträge lassen sich verschiedene Nutzungsszenarien ausprobieren. Änderungen werden nur für die aktuelle Sitzung vorgehalten und beim Szenariowechsel zurückgesetzt."
+        ]
+      ]
+    }
+  }
+};
 const copy = {
   en: {
     skip: 'Skip to content', work: 'Work', about: 'About', contact: 'Contact',
@@ -74,6 +220,7 @@ const copy = {
     intro: "I enjoy developing ideas further and turning them into something that helps people in everyday life. Today, my experience in nursing, design and software development comes together in product management for digital health applications.",
     explore: 'Explore my work', aboutLink: 'A little about me', location: 'Hamburg, Germany',
     projectsLabel: 'Selected work', projectsLead: 'Personal projects from my journey into digital products.',
+    caseLabel: 'Case study', closeCase: 'Close case study', caseType: 'Personal product concept',
     demo: 'Live demo', code: 'GitHub', newTab: 'opens in a new tab',
     aboutTitle: 'A little about me.',
     aboutLead: 'My career began with people, not technology.',
@@ -90,6 +237,7 @@ const copy = {
     intro: "Ich mag es, Ideen weiterzudenken und daraus etwas zu entwickeln, das Menschen im Alltag hilft. Im Produktmanagement für digitale Gesundheitsanwendungen kommen heute meine Erfahrungen aus der Pflege, dem Design und der Softwareentwicklung zusammen.",
     explore: 'Meine Projekte ansehen', aboutLink: 'Ein bisschen über mich', location: 'Hamburg, Deutschland',
     projectsLabel: 'Ausgewählte Projekte', projectsLead: 'Persönliche Projekte aus meinem Weg in die digitale Produktentwicklung.',
+    caseLabel: 'Case Study', closeCase: 'Case Study schließen', caseType: 'Persönliches Produktkonzept',
     demo: 'Live-Demo', code: 'GitHub', newTab: 'öffnet sich in einem neuen Tab',
     aboutTitle: 'Ein bisschen über mich.',
     aboutLead: 'Mein beruflicher Weg begann mit Menschen, nicht mit Technologie.',
@@ -108,6 +256,26 @@ function External({href, children, className='', label}) {
 
 export default function Portfolio() {
   const [lang, setLang] = useState('en');
+  const [activeCase, setActiveCase] = useState(null);
+  const caseDialog = useRef(null);
+  const caseTitle = useRef(null);
+  const caseScroll = useRef(null);
+  const caseTrigger = useRef(null);
+  function openCase(key, trigger) {
+    caseTrigger.current = trigger;
+    setActiveCase(key);
+  }
+  useEffect(() => {
+    if (activeCase && caseDialog.current && !caseDialog.current.open) {
+      caseDialog.current.showModal();
+      if (caseScroll.current) caseScroll.current.scrollTop = 0;
+      caseTitle.current?.focus({ preventScroll: true });
+    }
+  }, [activeCase]);
+  function closeCase() {
+    setActiveCase(null);
+    caseTrigger.current?.focus({ preventScroll: true });
+  }
   useEffect(() => {
     try {
       const saved = localStorage.getItem('anni-language');
@@ -120,6 +288,7 @@ export default function Portfolio() {
     try { localStorage.setItem('anni-language', next); } catch {}
   }
   const t = copy[lang];
+  const activeStudy = activeCase ? caseStudies[activeCase][lang] : null;
   return (
     <>
       <a className="skip" href="#main">{t.skip}</a>
@@ -153,12 +322,18 @@ export default function Portfolio() {
             </div>
           </div>
           <div className="hero-bottom">
-            <span className="hero-keywords" lang="en">
-              <span>Digital Health</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>Project &amp; Product Management</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>UX/UI Design</span>
-              <span><span className="small-separator" aria-hidden="true">/</span>Frontend Development</span>
-            </span>
+            <div className="hero-keywords" lang="en">
+              <span className="keyword-group">
+                <span>Digital Health</span>
+                <span className="small-separator" aria-hidden="true">·</span>
+                <span>Product &amp; Project Management</span>
+              </span>
+              <span className="keyword-group">
+                <span>UX/UI Design</span>
+                <span className="small-separator" aria-hidden="true">·</span>
+                <span>Frontend Development</span>
+              </span>
+            </div>
           </div>
         </section>
 
@@ -178,16 +353,43 @@ export default function Portfolio() {
                   <p className="project-type">{p.type[lang]}</p>
                   <h3>{p.name}</h3>
                   <p className="project-description">{p.description[lang]}</p>
-                  <ul className="tags" aria-label={lang==='en'?'Technologies':'Technologien'}>{p.stack.map(s=><li key={s}>{s}</li>)}</ul>
+                  <ul className="tags" aria-label={lang==='en'?'Project topics':'Projektschwerpunkte'}>{p.stack.map(s=><li key={s}>{s}</li>)}</ul>
                   <div className="project-actions">
                     <External className="button primary" href={p.url} label={p.name+' — '+t.demo+' ('+t.newTab+')'}>{t.demo}</External>
                     <External className="button secondary" href={p.repo} label={p.name+' — GitHub ('+t.newTab+')'}>{t.code}</External>
+                    {caseStudies[p.style] && <button type="button" className="button secondary" aria-haspopup="dialog" aria-label={p.name+' — '+t.caseLabel} onClick={e=>openCase(p.style,e.currentTarget)}>{t.caseLabel}</button>}
                   </div>
                 </div>
               </article>
             ))}
           </div>
         </section>
+
+        <dialog ref={caseDialog} className={'case-dialog '+(activeCase||'')} aria-labelledby="case-study-title" onClose={closeCase} onClick={e=>{if(e.target===e.currentTarget)caseDialog.current?.close();}}>
+          <div className="case-dialog-inner">
+            <div className="case-toolbar">
+              <p className="project-type">{t.caseType} · {t.caseLabel}</p>
+              <button type="button" className="case-close" aria-label={t.closeCase} onClick={()=>caseDialog.current?.close()}>×</button>
+            </div>
+            <div className="case-scroll" ref={caseScroll}>
+              <div className="case-header">
+                <h2 id="case-study-title" ref={caseTitle} tabIndex={-1}>{activeStudy?.title || t.caseLabel}</h2>
+                {activeStudy && <p className="case-intro">{activeStudy.intro}</p>}
+              </div>
+              {activeStudy && <div className="case-content">
+              {activeStudy.sections.map(([heading,body],i)=><section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
+                <h3>{heading}</h3>
+                {Array.isArray(body)?<ul>{body.map(item=><li key={item}>{item}</li>)}</ul>:<p>{body}</p>}
+                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
+              </section>)}
+              <div className="case-actions">
+                <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}</External>
+                <External className="button secondary" href={projects.find(p=>p.style===activeCase).repo}>{t.code}</External>
+              </div>
+              </div>}
+            </div>
+          </div>
+        </dialog>
 
         <section id="about" className="about-section wrap">
           <div className="about-card">
