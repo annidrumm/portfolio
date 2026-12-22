@@ -95,12 +95,12 @@ const caseStudies = {
           "I kept the scope focused on learning and orientation rather than adding social features or a points system. In the prototype, I refined the navigation, course library and progress indicators to make different learning states understandable."
         ],
         [
-          "What I would explore next",
+          "Next steps",
           "Test whether people can find and start a lesson without guidance, understand the content and return to it later. Completion, perceived clarity and qualitative feedback could guide the next iteration."
         ],
         [
-          "Prototype & scope",
-          "Personal, interactive prototype using HTML, CSS and JavaScript. All progress data is fictional and session-only. No individual medical advice. No external user research or measured outcomes are claimed."
+          "About the prototype",
+          "Interactive prototype with fictional learning progress available only during the current session. It provides health education, not individual medical advice."
         ]
       ]
     },
@@ -130,12 +130,12 @@ const caseStudies = {
           "Ich habe den Umfang auf Lernen und Orientierung fokussiert, statt soziale Funktionen oder ein Punktesystem zu ergänzen. Im Prototyp habe ich Navigation, Kursübersicht und Fortschrittsanzeigen weiterentwickelt, um die unterschiedlichen Lernzustände verständlich zu machen."
         ],
         [
-          "Was ich als Nächstes untersuchen würde",
+          "Nächste Schritte",
           "Können Menschen eine Lerneinheit eigenständig finden, die Inhalte verstehen und später weiterlernen? Abschlussraten, wahrgenommene Verständlichkeit und qualitatives Feedback könnten die nächste Iteration unterstützen."
         ],
         [
-          "Prototyp & Grenzen",
-          "Persönliches, interaktives Projekt mit HTML, CSS und JavaScript. Fortschrittsdaten sind fiktiv und nur innerhalb der Sitzung verfügbar. Keine individuelle medizinische Beratung. Es werden keine externen Nutzertests oder gemessenen Ergebnisse behauptet."
+          "Zum Prototyp",
+          "Interaktiver Prototyp mit fiktiven Lerndaten, die nur für die aktuelle Sitzung verfügbar sind. Er dient der Wissensvermittlung und ersetzt keine individuelle medizinische Beratung."
         ]
       ]
     }
@@ -167,12 +167,12 @@ const caseStudies = {
           "Rather than scores or streaks, I focused on reflection and a calm interface. Three demo states show how the experience changes from a welcoming empty state to initial entries and a longer-term overview."
         ],
         [
-          "What I would explore next",
+          "Next steps",
           "Find out whether the first check-in is easy to understand and whether the overview supports reflection without creating pressure. Before a real launch, explore privacy, data minimisation and secure handling of personal information."
         ],
         [
-          "Prototype & scope",
-          "Personal, interactive prototype using HTML, CSS and JavaScript. All demo data is fictional; changes last only for the session and reset when switching scenarios. No external user research or measured outcomes are claimed."
+          "About the prototype",
+          "Interactive prototype with fictional journal entries. Changes are session-only and reset when switching demo scenarios."
         ]
       ]
     },
@@ -202,12 +202,12 @@ const caseStudies = {
           "Statt Punktesystemen oder Erfolgsserien stehen Selbstreflexion und eine ruhige Nutzeroberfläche im Mittelpunkt. Drei Demo-Zustände zeigen den Übergang vom Einstieg über erste Einträge bis zu einer längerfristigen Übersicht."
         ],
         [
-          "Was ich als Nächstes untersuchen würde",
+          "Nächste Schritte",
           "Ist der erste Check-in verständlich? Unterstützt die Übersicht bei der Reflexion, ohne zusätzlichen Druck aufzubauen? Vor einem realen Produktstart wären Datenschutz, Datensparsamkeit und der sichere Umgang mit persönlichen Informationen zu klären."
         ],
         [
-          "Prototyp & Grenzen",
-          "Persönliches, interaktives Projekt mit HTML, CSS und JavaScript. Alle Demo-Daten sind fiktiv; Änderungen gelten nur für die Sitzung und werden beim Wechsel des Szenarios zurückgesetzt. Es werden keine externen Nutzertests oder gemessenen Ergebnisse behauptet."
+          "Zum Prototyp",
+          "Interaktiver Prototyp mit fiktiven Journaleinträgen. Änderungen bleiben auf die aktuelle Sitzung beschränkt und werden beim Szenariowechsel zurückgesetzt."
         ]
       ]
     }
@@ -220,7 +220,7 @@ const copy = {
     intro: "I enjoy developing ideas further and turning them into something that helps people in everyday life. Today, my experience in nursing, design and software development comes together in product management for digital health applications.",
     explore: 'Explore my work', aboutLink: 'A little about me', location: 'Hamburg, Germany',
     projectsLabel: 'Selected work', projectsLead: 'Personal projects from my journey into digital products.',
-    focusTitle: 'My focus', focusText: 'At HEK, I work on the development of digital health products, including member services, the electronic patient record (ePA) and the TI messenger. I enjoy finding a balance between what people need, technical possibilities and regulatory requirements.', focusTags: ['Product & Project Management', 'Digital Services', 'ePA & TI Messenger', 'Requirements'], caseLabel: 'Case study', closeCase: 'Close case study', caseType: 'Personal product concept',
+    caseLabel: 'Case study', closeCase: 'Close case study', caseType: 'Personal product concept',
     demo: 'Live demo', code: 'GitHub', newTab: 'opens in a new tab',
     aboutTitle: 'A little about me.',
     aboutLead: 'My career began with people, not technology.',
@@ -237,7 +237,7 @@ const copy = {
     intro: "Ich mag es, Ideen weiterzudenken und daraus etwas zu entwickeln, das Menschen im Alltag hilft. Im Produktmanagement für digitale Gesundheitsanwendungen kommen heute meine Erfahrungen aus der Pflege, dem Design und der Softwareentwicklung zusammen.",
     explore: 'Meine Projekte ansehen', aboutLink: 'Ein bisschen über mich', location: 'Hamburg, Deutschland',
     projectsLabel: 'Ausgewählte Projekte', projectsLead: 'Persönliche Projekte aus meinem Weg in die digitale Produktentwicklung.',
-    focusTitle: 'Mein Fokus', focusText: 'Bei der HEK beschäftige ich mich mit der Weiterentwicklung digitaler Gesundheitsprodukte, darunter Versichertenservices, die elektronische Patientenakte (ePA) und der TI-Messenger. Mich interessiert, wie sich Nutzerbedürfnisse, technische Möglichkeiten und regulatorische Anforderungen miteinander verbinden lassen.', focusTags: ['Produkt- & Projektmanagement', 'Digitale Services', 'ePA & TI-Messenger', 'Anforderungen'], caseLabel: 'Case Study', closeCase: 'Case Study schließen', caseType: 'Persönliches Produktkonzept',
+    caseLabel: 'Case Study', closeCase: 'Case Study schließen', caseType: 'Persönliches Produktkonzept',
     demo: 'Live-Demo', code: 'GitHub', newTab: 'öffnet sich in einem neuen Tab',
     aboutTitle: 'Ein bisschen über mich.',
     aboutLead: 'Mein beruflicher Weg begann mit Menschen, nicht mit Technologie.',
@@ -258,9 +258,23 @@ export default function Portfolio() {
   const [lang, setLang] = useState('en');
   const [activeCase, setActiveCase] = useState(null);
   const caseDialog = useRef(null);
-  function openCase(key) {
+  const caseTitle = useRef(null);
+  const caseScroll = useRef(null);
+  const caseTrigger = useRef(null);
+  function openCase(key, trigger) {
+    caseTrigger.current = trigger;
     setActiveCase(key);
-    caseDialog.current?.showModal();
+  }
+  useEffect(() => {
+    if (activeCase && caseDialog.current && !caseDialog.current.open) {
+      caseDialog.current.showModal();
+      if (caseScroll.current) caseScroll.current.scrollTop = 0;
+      caseTitle.current?.focus({ preventScroll: true });
+    }
+  }, [activeCase]);
+  function closeCase() {
+    setActiveCase(null);
+    caseTrigger.current?.focus({ preventScroll: true });
   }
   useEffect(() => {
     try {
@@ -317,16 +331,6 @@ export default function Portfolio() {
           </div>
         </section>
 
-        <section className="wrap focus-section" aria-labelledby="focus-title">
-          <div className="focus-card">
-            <h2 id="focus-title">{t.focusTitle}<span>.</span></h2>
-            <div className="focus-body">
-              <p>{t.focusText}</p>
-              <ul className="tags" aria-label={lang==='en'?'Areas of focus':'Schwerpunkte'}>{t.focusTags.map(s=><li key={s}>{s}</li>)}</ul>
-            </div>
-          </div>
-        </section>
-
         <section id="work" className="wrap work-section">
           <div className="section-heading">
             <h2>{t.projectsLabel}<span>.</span></h2>
@@ -347,7 +351,7 @@ export default function Portfolio() {
                   <div className="project-actions">
                     <External className="button primary" href={p.url} label={p.name+' — '+t.demo+' ('+t.newTab+')'}>{t.demo}</External>
                     <External className="button secondary" href={p.repo} label={p.name+' — GitHub ('+t.newTab+')'}>{t.code}</External>
-                    {caseStudies[p.style] && <button type="button" className="button secondary case-button" aria-haspopup="dialog" aria-label={p.name+' — '+t.caseLabel} onClick={()=>openCase(p.style)}>{t.caseLabel} <span aria-hidden="true">↗</span></button>}
+                    {caseStudies[p.style] && <button type="button" className="button secondary case-button" aria-haspopup="dialog" aria-label={p.name+' — '+t.caseLabel} onClick={e=>openCase(p.style,e.currentTarget)}>{t.caseLabel} <span aria-hidden="true">↗</span></button>}
                   </div>
                 </div>
               </article>
@@ -355,26 +359,29 @@ export default function Portfolio() {
           </div>
         </section>
 
-        <dialog ref={caseDialog} className={'case-dialog '+(activeCase||'')} aria-labelledby="case-study-title" onClose={()=>setActiveCase(null)} onClick={e=>{if(e.target===e.currentTarget)caseDialog.current?.close();}}>
+        <dialog ref={caseDialog} className={'case-dialog '+(activeCase||'')} aria-labelledby="case-study-title" onClose={closeCase} onClick={e=>{if(e.target===e.currentTarget)caseDialog.current?.close();}}>
           <div className="case-dialog-inner">
-            <div className="case-header">
-              <div>
-                <p className="project-type">{t.caseType} · {t.caseLabel}</p>
-                <h2 id="case-study-title">{activeStudy?.title || t.caseLabel}</h2>
-                {activeStudy && <p className="case-intro">{activeStudy.intro}</p>}
-              </div>
+            <div className="case-toolbar">
+              <p className="project-type">{t.caseType} · {t.caseLabel}</p>
               <button type="button" className="case-close" aria-label={t.closeCase} onClick={()=>caseDialog.current?.close()}>×</button>
             </div>
-            {activeStudy && <div className="case-content">
+            <div className="case-scroll" ref={caseScroll}>
+              <div className="case-header">
+                <h2 id="case-study-title" ref={caseTitle} tabIndex={-1}>{activeStudy?.title || t.caseLabel}</h2>
+                {activeStudy && <p className="case-intro">{activeStudy.intro}</p>}
+              </div>
+              {activeStudy && <div className="case-content">
               {activeStudy.sections.map(([heading,body],i)=><section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
                 <h3>{heading}</h3>
                 {Array.isArray(body)?<ul>{body.map(item=><li key={item}>{item}</li>)}</ul>:<p>{body}</p>}
+                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
               </section>)}
               <div className="case-actions">
                 <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}</External>
                 <External className="button secondary" href={projects.find(p=>p.style===activeCase).repo}>{t.code}</External>
               </div>
-            </div>}
+              </div>}
+            </div>
           </div>
         </dialog>
 
