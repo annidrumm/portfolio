@@ -96,7 +96,7 @@ const caseStudies = {
         ],
         [
           "Next steps",
-          "Test whether people can find and start a lesson without guidance, understand the content and return to it later. Completion, perceived clarity and qualitative feedback could guide the next iteration."
+          "Test whether people can find and start a lesson without guidance, understand the content and return to it later. I would look at whether people complete the lessons and how easy the content is to understand."
         ],
         [
           "About the prototype",
@@ -131,7 +131,7 @@ const caseStudies = {
         ],
         [
           "Nächste Schritte",
-          "Können Menschen eine Lerneinheit eigenständig finden, die Inhalte verstehen und später weiterlernen? Abschlussraten, wahrgenommene Verständlichkeit und qualitatives Feedback könnten die nächste Iteration unterstützen."
+          "Können Menschen eine Lerneinheit eigenständig finden, die Inhalte verstehen und später weiterlernen? Dabei würde ich darauf achten, ob die Lerneinheiten abgeschlossen werden und wie verständlich die Inhalte sind."
         ],
         [
           "Zum Prototyp",
@@ -172,7 +172,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "Explore different usage scenarios with fictional journal entries. Changes are kept only for the current session and reset when switching scenarios."
+          "Explore different usage scenarios with fictional journal entries. Changes only last for the current session and reset when switching scenarios."
         ]
       ]
     },
@@ -207,7 +207,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Anhand fiktiver Journaleinträge lassen sich verschiedene Nutzungsszenarien ausprobieren. Änderungen werden nur für die aktuelle Sitzung vorgehalten und beim Szenariowechsel zurückgesetzt."
+          "Anhand fiktiver Journaleinträge lassen sich verschiedene Nutzungsszenarien ausprobieren. Änderungen bleiben nur während der aktuellen Sitzung erhalten und werden beim Szenariowechsel zurückgesetzt."
         ]
       ]
     }
