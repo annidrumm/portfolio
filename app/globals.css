@@ -175,3 +175,19 @@ body:has(.case-dialog[open]) { overflow:hidden; }
   .case-header { padding:4px 22px 20px; }
   .case-content { grid-template-columns:1fr; gap:22px; padding:22px; }
 }
+
+/* Hierarchy between product case studies and earlier development projects. */
+.earlier-heading{margin:48px 0 20px;font-size:clamp(28px,3.2vw,40px)}
+.earlier-projects .cover{height:clamp(190px,24vw,285px)}
+.earlier-projects .project-content{padding-top:23px}
+.language button{min-height:44px;min-width:44px}
+.case-content{grid-template-columns:1fr;gap:26px;padding:32px;max-width:760px;margin:auto}
+.case-section p+p,.case-section ul+p,.case-section p+ul{margin-top:12px}
+.case-section{min-width:0}
+.case-section:not(.case-scope)+.case-section:not(.case-scope){border-top:1px solid var(--line);padding-top:22px}
+.case-section p,.case-section li{font-size:16px}
+.case-scope p{font-size:15px}
+.case-actions{grid-column:1}
+@media(max-width:680px){.earlier-heading{margin:35px 0 17px}.earlier-projects .cover{height:clamp(190px,60vw,310px)}.case-content{padding:22px;gap:22px}.case-section:not(.case-scope)+.case-section:not(.case-scope){padding-top:18px}}
+/* Keep the small case-study label readable on both pastel headers. */
+.case-toolbar .project-type{color:#405e4e}
