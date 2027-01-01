@@ -12,15 +12,15 @@ My approach to product management is shaped by my experience in healthcare, desi
 
 ## Selected projects
 
-- [Health in Minutes](https://health-in-minutes.vercel.app/) — digital health, health literacy and microlearning ([source](https://github.com/annidrumm/health-in-minutes))
+- [Health in Minutes](https://health-in-minutes.vercel.app/) — digital health, health literacy and practical everyday health suggestions ([source](https://github.com/annidrumm/health-in-minutes))
 - [Mindful Journal](https://my-mindful-journal.vercel.app/) — digital health, everyday wellbeing and reflective design ([source](https://github.com/annidrumm/mindful-journal))
-
-Health in Minutes and Mindful Journal are the main product case studies, available in English and German. They explain the product challenge, intended audience, product questions, priorities, product decisions, prototype refinements and planned user tests. The prototypes use fictional data; planned user research is not presented as completed validation. Each project links directly to its live demo and source code.
 
 ## Earlier development projects
 
 - [Recipe Search](https://daily-recipe-search.vercel.app/) — responsive frontend development and recipe data from a REST API ([source](https://github.com/annidrumm/recipe-api))
 - [Influencer Finder](https://influencer-finder.vercel.app/) — mobile-first product concept, design and development ([source](https://github.com/annidrumm/influencer-finder))
+
+Health in Minutes and Mindful Journal are the main product case studies, available in English and German. They explain the product challenge, intended audience, learning hypotheses, priorities, product decisions, prototype refinements and planned user tests. The prototypes use fictional data; planned user research is not presented as completed validation. Each project links directly to its live demo and source code.
 
 ## Local development
 

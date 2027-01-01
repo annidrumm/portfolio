@@ -9,25 +9,25 @@ const links = {
 const projects = [
   {
     "name": "Health in Minutes",
-    "cover": "/projects/health-in-minutes-2026.webp",
+    "cover": "/projects/health-in-minutes-v2-illustrated.webp",
     "coverWidth": 1341,
     "coverHeight": 1173,
     "alt": {
-      "en": "Illustrated Health in Minutes cover with health learning topics and personal learning progress on a dusty blue background",
-      "de": "Illustriertes Health-in-Minutes-Cover mit Gesundheitsthemen und persönlichem Lernfortschritt auf staubblauem Hintergrund"
+      "de": "Illustriertes Health-in-Minutes-Cover mit Alltagsempfehlungen, Lerninhalten und Petrol-Farbwelt",
+      "en": "Illustrated Health in Minutes cover featuring everyday suggestions and learning topics in a soft petrol colour palette"
     },
     "type": {
       "en": "Digital Health · Product Concept & Prototyping",
       "de": "Digital Health · Produktkonzept & Prototyping"
     },
     "description": {
-      "en": "Health knowledge in short, everyday learning units. With Health in Minutes, I want to explore how short lessons, simple navigation and a clear overview of learning progress can make health topics more accessible.",
-      "de": "Gesundheitswissen in kleinen, alltagstauglichen Lerneinheiten. Mit Health in Minutes möchte ich herausfinden, wie kurze Lerninhalte, eine einfache Navigation und ein übersichtlicher Lernfortschritt den Zugang zu Gesundheitsthemen erleichtern können."
+      "de": "Gesundheitswissen und kleine Impulse für den Alltag. Mit Health in Minutes möchte ich herausfinden, wie digitale Angebote Menschen dabei unterstützen können, sich eine gute gesundheitliche Basis aufzubauen – auch an Tagen, an denen wenig Zeit oder Energie zur Verfügung steht.",
+      "en": "Health knowledge and small ideas for everyday life. With Health in Minutes, I want to explore how digital tools can help people build a foundation for their health – even on days when time or energy is limited."
     },
     "stack": [
       "Digital Health",
       "Health Literacy",
-      "Product Concept",
+      "Product Management",
       "MVP",
       "UX/UI"
     ],
@@ -124,105 +124,123 @@ const caseStudies = {
   "health": {
     "en": {
       "title": "Health in Minutes",
-      "intro": "Health knowledge for everyday life, in small, realistic steps.",
+      "intro": "Everyday health, in small, realistic steps.",
       "sections": [
         [
           "The challenge",
-          "Health information can quickly feel overwhelming. At the same time, many personal health goals are based on what we can achieve on days when we feel particularly motivated or full of energy.\n\nI’m interested in how digital tools can help people build a foundation for their health that fits into everyday life, even on more difficult days."
+          "Many people know that movement, enough sleep and regular breaks are important for their health. The challenge is often putting that knowledge into practice in everyday life.\n\nHealth goals are often based on what we can achieve on days when we feel particularly motivated or full of energy. I’m more interested in how we can build a foundation for our health that remains realistic on busy or more difficult days."
         ],
         [
           "Who it is for",
-          "People who want to explore health topics at their own pace and are looking for small, practical ideas, regardless of their previous experience or motivation."
+          "People who want to be more mindful of their health, but don’t always have the time or find it difficult to put their intentions into practice."
         ],
         [
           "What I want to find out",
-          "Can short, accessible lessons help people understand health better and make small changes that work for them in the long term?"
+          "How can digital tools help people understand health better and make small changes that work for them in the long term?"
+        ],
+        [
+          "From idea to iteration",
+          "The original focus of Health in Minutes was on making health knowledge accessible through short, understandable lessons.\n\nAs I developed the product further, I began to ask how this knowledge could be applied in everyday life. This led to the idea of complementing the learning content with small activities based on the time people have available and their current situation."
         ],
         [
           "What I prioritised",
           [
-            "Short lessons on sleep, stress and everyday movement",
-            "Optional knowledge checks",
-            "A simple overview of learning progress",
-            "Three usage states: getting started, courses in progress and completed courses"
+            "Short lessons on sleep, stress and everyday movement.",
+            "36 practical ideas tailored to different time windows and everyday situations.",
+            "A direct connection between health knowledge and everyday action.",
+            "The ability to save helpful ideas for later.",
+            "A clear overview of learning progress and optional knowledge checks."
           ]
         ],
         [
           "Product decisions",
-          "I wanted to avoid adding pressure to people’s health routines. Instead, the focus is on small, everyday steps, such as moving a little more when possible or becoming more mindful of sleep and stress.\n\nI wanted to focus on health education first, so I deliberately left out social features, points and fixed performance goals."
+          "I wanted to make sure that the app itself wouldn’t become another task in everyday life.\n\nIn the first draft, users could select their current energy level in addition to the time available and their situation. I deliberately reduced these choices. Instead, users can discover a gentler activity when needed, without having to answer another question first.\n\nI deliberately left out points, daily performance goals and mandatory activities. Saving an idea does not mean that it needs to be completed."
         ],
         [
           "What I refined",
-          "While testing the prototype, I noticed that it could become harder to find your way around when several courses had been started or completed.\n\nI adjusted the learning overview and made it easier to return to courses in progress. Completed lessons remain available to revisit whenever needed."
+          "Through repeated testing of the interactive prototype, I refined navigation, course completion, recommendations and different usage states.\n\nIt was particularly important to me that users could decide for themselves whether they wanted to learn something, discover a small activity or take a break.\n\nI also refined the visual design step by step, with the aim of creating a calm, trustworthy and easy-to-understand interface."
         ],
         [
           "Next steps",
           {
-            "lead": "In further user tests, I would like to find out whether people can:",
+            "lead": "In further user tests with three to four people, I would like to find out whether people:",
             "items": [
-              "Find a suitable lesson on their own.",
-              "Understand the content.",
-              "Easily continue courses they have started.",
-              "Find the content helpful and practical in everyday life."
+              "Can find a suitable activity independently and quickly.",
+              "Find the recommendations helpful and practical in everyday life.",
+              "Understand the connection between learning content and everyday action.",
+              "Experience the app as supportive rather than as additional pressure."
             ],
             "after": "Before a real product launch, the health content would also need to be reviewed by qualified professionals."
           }
         ],
         [
+          "My contribution",
+          "My own product idea, problem definition, product concept, prioritisation, UX/UI and iterative development of an AI-assisted prototype."
+        ],
+        [
           "About the prototype",
-          "The interactive live demo lets you explore different stages of learning using fictional data. Progress is limited to the current session. The content is for health education and does not replace individual medical advice."
+          "The interactive demo uses fictional data to explore different usage states. So far, I have carried out my own prototype tests and automated functional checks. Qualitative user interviews are still planned.\n\nThe content is for health education and does not replace individual medical advice."
         ]
       ]
     },
     "de": {
       "title": "Health in Minutes",
-      "intro": "Gesundheitswissen für den Alltag – in kleinen, realistischen Schritten.",
+      "intro": "Gesundheit im Alltag – in kleinen, realistischen Schritten.",
       "sections": [
         [
           "Die Herausforderung",
-          "Gesundheitsinformationen können schnell unübersichtlich werden. Gleichzeitig orientieren sich viele persönliche Gesundheitsziele daran, was wir an besonders motivierten oder energiereichen Tagen schaffen können.\n\nMich interessiert, wie digitale Angebote Menschen dabei unterstützen können, sich eine gute gesundheitliche Basis aufzubauen, die auch an weniger guten Tagen realistisch in den Alltag passt."
+          "Viele Menschen wissen, dass Bewegung, ausreichend Schlaf oder regelmäßige Pausen wichtig für ihre Gesundheit sind. Die Herausforderung liegt häufig darin, dieses Wissen im Alltag umzusetzen.\n\nGesundheitliche Ziele orientieren sich oft daran, was wir an besonders motivierten oder energiereichen Tagen schaffen können. Mich interessiert vielmehr, wie wir uns eine gute gesundheitliche Basis aufbauen können, die auch an stressigen oder weniger guten Tagen realistisch bleibt."
         ],
         [
           "Für wen?",
-          "Menschen, die sich im eigenen Tempo mit Gesundheitsthemen beschäftigen möchten und sich kleine, alltagstaugliche Impulse wünschen – unabhängig von ihrer bisherigen Erfahrung oder Motivation."
+          "Menschen, die sich bewusster mit ihrer Gesundheit beschäftigen möchten, sich im Alltag aber nicht immer die Zeit dafür nehmen können oder denen die Umsetzung schwerfällt."
         ],
         [
           "Was ich herausfinden möchte",
-          "Können kurze, verständlich aufbereitete Lerneinheiten Menschen dabei helfen, Gesundheit besser zu verstehen und kleine, für sie passende Veränderungen langfristig in ihren Alltag zu integrieren?"
+          "Wie können digitale Angebote Menschen dabei unterstützen, Gesundheitswissen besser zu verstehen und kleine, für sie passende Veränderungen langfristig in ihren Alltag zu integrieren?"
+        ],
+        [
+          "Von der Idee zur Weiterentwicklung",
+          "Der ursprüngliche Fokus von Health in Minutes lag auf der Vermittlung von Gesundheitswissen durch kurze, verständliche Lerneinheiten.\n\nBei der Weiterentwicklung habe ich mir zunehmend die Frage gestellt, wie dieses Wissen im Alltag angewendet werden kann. Daraus entstand die Idee, die Lerninhalte durch kleine Aktivitäten zu ergänzen, die sich an der verfügbaren Zeit und der jeweiligen Alltagssituation orientieren."
         ],
         [
           "Was ich priorisiert habe",
           [
-            "Kurze Lerneinheiten zu Schlaf, Stress und Alltagsbewegung",
-            "Optionale Wissensabfragen",
-            "Eine einfache Übersicht des Lernfortschritts",
-            "Drei unterschiedliche Nutzungszustände: Einstieg, laufende und abgeschlossene Kurse"
+            "Kurze Lerneinheiten zu Schlaf, Stress und Alltagsbewegung.",
+            "36 alltagstaugliche Impulse, abgestimmt auf unterschiedliche Zeitfenster und Situationen.",
+            "Eine direkte Verbindung zwischen Gesundheitswissen und praktischer Anwendung.",
+            "Die Möglichkeit, hilfreiche Aktivitäten für später zu speichern.",
+            "Einen übersichtlichen Lernfortschritt und freiwillige Wissensabfragen."
           ]
         ],
         [
           "Produktentscheidungen",
-          "Mir war wichtig, Gesundheit nicht mit zusätzlichem Leistungsdruck zu verbinden. Statt großer Veränderungen stehen kleine, alltagstaugliche Schritte im Mittelpunkt – beispielsweise etwas mehr Bewegung im Alltag oder ein bewussterer Umgang mit Schlaf und Stress.\n\nIch wollte mich zunächst auf die Vermittlung von Gesundheitswissen konzentrieren. Auf soziale Funktionen, Punktesysteme und feste Leistungsziele habe ich deshalb bewusst verzichtet."
+          "Mir war wichtig, dass die Anwendung nicht selbst zu einer weiteren Aufgabe im Alltag wird.\n\nIm ersten Entwurf konnten Nutzer neben der verfügbaren Zeit und ihrer Alltagssituation auch ihr aktuelles Energielevel auswählen. Diese Auswahl habe ich bewusst reduziert. Stattdessen können Nutzer bei Bedarf eine weniger anspruchsvolle Aktivität entdecken, ohne vorher eine zusätzliche Frage beantworten zu müssen.\n\nAuf Punktesysteme, tägliche Leistungsziele und verpflichtende Aktivitäten habe ich bewusst verzichtet. Auch das Speichern einer Aktivität bedeutet nicht, dass diese erledigt werden muss."
         ],
         [
           "Was ich weiterentwickelt habe",
-          "Beim Testen des Prototyps ist mir aufgefallen, dass die Orientierung bei mehreren begonnenen oder bereits abgeschlossenen Kursen verloren gehen kann.\n\nDaraufhin habe ich die Lernübersicht angepasst und den Wiedereinstieg in begonnene Kurse vereinfacht. Auch abgeschlossene Inhalte bleiben weiterhin zugänglich und können bei Bedarf erneut gelesen werden."
+          "Durch wiederholtes Testen des interaktiven Prototyps habe ich die Navigation, den Kursabschluss, die Empfehlungen und verschiedene Nutzungszustände weiterentwickelt.\n\nBesonders wichtig war mir, dass Nutzer jederzeit selbst entscheiden können, ob sie gerade etwas lernen, eine kleine Aktivität entdecken oder eine Pause machen möchten.\n\nAuch die visuelle Gestaltung wurde schrittweise weiterentwickelt. Das Ziel war eine ruhige, vertrauensvolle und gut verständliche Benutzeroberfläche."
         ],
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests würde ich gerne herausfinden, ob Menschen:",
+            "lead": "In weiteren Nutzertests mit drei bis vier Personen möchte ich herausfinden, ob Menschen:",
             "items": [
-              "Eigenständig eine passende Lerneinheit finden.",
-              "Die Inhalte gut verstehen.",
-              "Begonnene Kurse problemlos fortsetzen können.",
-              "Die Inhalte als hilfreich und alltagstauglich empfinden."
+              "Eigenständig und schnell eine passende Aktivität finden.",
+              "Die Empfehlungen als hilfreich und alltagstauglich empfinden.",
+              "Den Zusammenhang zwischen Lerninhalten und praktischer Umsetzung verstehen.",
+              "Die Anwendung als unterstützend und nicht als zusätzlichen Leistungsdruck wahrnehmen."
             ],
             "after": "Vor einem realen Produktstart wäre außerdem eine fachliche Prüfung der Gesundheitsinhalte wichtig."
           }
         ],
         [
+          "Mein Beitrag",
+          "Eigenständige Produktidee, Problemdefinition, Produktkonzeption, Priorisierung, UX/UI und iterative Weiterentwicklung eines KI-gestützt umgesetzten Prototyps."
+        ],
+        [
           "Zum Prototyp",
-          "Die interaktive Live-Demo ermöglicht es, verschiedene Lernstände anhand fiktiver Daten auszuprobieren. Der Lernfortschritt bleibt auf die aktuelle Sitzung beschränkt. Die Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
+          "Die interaktive Demo ermöglicht es, unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests. Qualitative Nutzerinterviews stehen noch aus.\n\nDie Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
         ]
       ]
     }
@@ -561,6 +579,14 @@ export default function Portfolio() {
               {activeStudy.sections.map(([heading,body],i)=><section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
                 <h3>{heading}</h3>
                 <CaseBody body={body} />
+                {activeCase==='health' && i===3 && <>
+                  <div className="health-comparison">
+                    <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
+                    <figure><img src="/projects/health-in-minutes-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit praktischen Impulsen':'Illustrated cover of the second version with practical ideas'} width={1341} height={1173} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Wissen & Umsetzung':'Knowledge & action'}</figcaption></figure>
+                  </div>
+                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
+                </>}
+
                 {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
               </section>)}
               <div className="case-actions">
