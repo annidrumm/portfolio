@@ -64,7 +64,7 @@ h2 { font-family:var(--serif); font-weight:400; font-size:clamp(36px,4vw,55px); 
 .cover:hover img { transform:scale(1.015); }
 .influencer .cover { background:#210d51; }
 .recipe .cover { background:#cfe2cc; }
-.journal .cover { background:#e9cfc7; }
+.journal .cover { background:#2e5141; }
 .health .cover { background:#cdddeb; }
 .project-content { display:flex; flex-direction:column; flex:1; padding:27px 28px 29px; }
 .project-type { font-size:13px; letter-spacing:.01em; font-weight:600; color:var(--green); margin-bottom:10px; }
@@ -149,7 +149,7 @@ h3 { font-family:var(--sans); font-weight:650; font-size:28px; letter-spacing:-.
 .case-scroll { overflow-y:auto; overscroll-behavior:contain; min-height:0; }
 .case-header { padding:4px 32px 26px; border-bottom:1px solid var(--line); }
 .case-dialog.health :is(.case-header,.case-toolbar) { background:#e4edf5; }
-.case-dialog.journal :is(.case-header,.case-toolbar) { background:#f4e4de; }
+.case-dialog.journal :is(.case-header,.case-toolbar) { background:#dfe4d5; }
 .case-header h2 { font-size:clamp(31px,5vw,47px); }
 .case-header h2:focus { outline:none; }
 body:has(.case-dialog[open]) { overflow:hidden; }
@@ -198,7 +198,7 @@ body:has(.case-dialog[open]) { overflow:hidden; }
 /* Match each cover's edge colour and gently blend its empty image margin.
    Keep the full illustration visible, without letterbox seams at any card width. */
 .health .cover{background:#bbdbde}
-.journal .cover{background:#ead0c8}
+.journal .cover{background:#2e5141}
 .recipe .cover{background:#cfe1cc}
 .influencer .cover{background:#221053}
 .project .cover img{width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;mask-image:linear-gradient(to right,transparent,#000 3%,#000 97%,transparent),linear-gradient(to bottom,transparent,#000 2%,#000 98%,transparent);mask-composite:intersect}

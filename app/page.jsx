@@ -37,20 +37,20 @@ const projects = [
   },
   {
     "name": "Mindful Journal",
-    "cover": "/projects/mindful-journal-2026.webp",
+    "cover": "/projects/mindful-journal-v2-illustrated.webp",
     "coverWidth": 1344,
     "coverHeight": 1170,
     "alt": {
-      "en": "Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background",
-      "de": "Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund"
+      "en": "Illustrated Mindful Journal 2.0 cover showing types of rest and a needs review in forest green",
+      "de": "Illustriertes Mindful-Journal-2.0-Cover mit Erholungsformen und Bedürfnisrückblick in Waldgrün"
     },
     "type": {
       "en": "Digital Health · Product Concept & Prototyping",
       "de": "Digital Health · Produktkonzept & Prototyping"
     },
     "description": {
-      "en": "A digital journal for small moments of reflection. I’m interested in how digital tools can help people become more aware of their own wellbeing, without adding pressure to perform.",
-      "de": "Ein digitales Journal für kleine Momente der Selbstreflexion. Mich interessiert, wie digitale Angebote Menschen dabei unterstützen können, ihr eigenes Wohlbefinden bewusster wahrzunehmen – ganz ohne zusätzlichen Leistungsdruck."
+      "en": "A digital journal for needs-based reflection and everyday recovery. With Mindful Journal, I want to explore how digital tools can help people recognise what they need – without adding pressure to perform.",
+      "de": "Ein digitales Journal für bedürfnisorientierte Selbstreflexion und Erholung im Alltag. Mit Mindful Journal möchte ich herausfinden, wie digitale Angebote Menschen dabei unterstützen können, eigene Bedürfnisse wahrzunehmen – ohne zusätzlichen Leistungsdruck."
     },
     "stack": [
       "Digital Health",
@@ -249,105 +249,133 @@ const caseStudies = {
   "journal": {
     "en": {
       "title": "Mindful Journal",
-      "intro": "A quiet space for small moments of reflection.",
+      "intro": "Small moments for yourself – from checking in to understanding what you need.",
       "sections": [
         [
           "The challenge",
-          "Everyday life often leaves little room to pause and notice our own needs. At the same time, digital tools can create additional pressure through daily goals, reminders and streaks.\n\nI’m interested in how a digital experience can invite people to take time for themselves, without feeling they have to achieve something."
+          "Everyday life often leaves little room to pause and notice our own needs. At the same time, digital wellbeing tools can create additional pressure through daily goals and streaks.\n\nI wanted to explore how a digital journal could make reflection easier without turning wellbeing into a task."
         ],
         [
           "Who it is for",
-          "People who want to become more aware of their own wellbeing and are looking for an uncomplicated way to reflect in everyday life."
+          "People who want to become more aware of their feelings, energy and needs, and are looking for an uncomplicated way to reflect at their own pace."
         ],
         [
           "What I want to find out",
-          "Can a simple digital journal help people become more aware of their mood, energy and personal needs without turning into another obligation?"
+          "Can a short check-in and optional reflection help people recognise what they need, including different ways to rest, without feeling additional pressure?"
+        ],
+        [
+          "From idea to iteration",
+          "Version 1.0 focused on mood and energy check-ins, journaling, a one-minute pause and a wellbeing overview.\n\nA yoga class that introduced me to the seven types of rest inspired me to look beyond sleep as the only response to tiredness. Version 2.0 adds a needs-based check-in, movement as a possible need, seven forms of rest and practical, optional ideas for everyday life. The emphasis shifts from simply recording how you feel to exploring what might help."
+        ],
+        [
+          "Market exploration",
+          "I reviewed publicly available information on seven direct and adjacent products, including mood trackers, guided journals and rest-focused tools. Quick check-ins and reflection prompts are established patterns; needs-based reflection and the seven types of rest already exist elsewhere.\n\nMy positioning hypothesis is to combine a short, flexible check-in with different forms of rest and a low-pressure experience. This exploratory research is not evidence of a unique market gap."
         ],
         [
           "What I prioritised",
           [
-            "Short mood and energy check-ins",
-            "Personal journal entries and reflection",
-            "A one-minute mindfulness pause",
-            "A clear overview of wellbeing over time"
+            "A three-step check-in for mood, energy and needs, with the option to skip questions.",
+            "A journal with free notes, editing, filtering and swipe-to-delete with a confirmation.",
+            "Seven forms of rest, each with a reflection question and two optional everyday ideas.",
+            "Four additional themes: emotions, needs, boundaries and self-care.",
+            "A flexible one-, two- or three-minute pause with optional sound and visible completion feedback.",
+            "A descriptive 7- and 30-day review of recorded needs and reflections."
           ]
         ],
         [
           "Product decisions",
-          "I wanted to create a calm space where people can decide for themselves when and how they use the app.\n\nI deliberately left out points, daily goals and streaks. Days without entries should not feel like a failure.\n\nThree different data states show how the experience evolves from the first check-in through early entries to a longer-term overview."
+          "I deliberately left out scores, streaks, mandatory tasks and automated diagnoses. Movement can be a form of recovery for some people; users can choose their own needs rather than receive a prescribed answer.\n\nReflection questions can be read without writing anything. The review shows recorded information, not an assessment of someone's health or an explanation of its causes."
         ],
         [
           "What I refined",
-          "In the design, I wanted to combine a soft, understated colour palette with good readability.\n\nDuring prototyping, I refined font weights, colour contrasts and the visual hierarchy. I also made the different views more distinct to make navigation easier."
+          "During repeated prototype testing, I improved the back navigation, the distinction between skipping and cancelling, the journal filters, the timer and its feedback, and the behavior of text fields when the mobile keyboard is active.\n\nI replaced the original rose palette with a calm forest-green and cream design, simplified repetitive copy and made data labels clearer. Contrast calculations, semantic checks and automated functional checks covered 55 generated view and data-state snapshots; I also confirmed the sound and swipe-to-delete on my iPhone. Full device and screen-reader testing remains open."
         ],
         [
           "Next steps",
           {
-            "lead": "In further user tests, I would like to find out whether people:",
+            "lead": "In further exploratory user tests with about five participants, I would like to find out whether people:",
             "items": [
-              "Can complete their first check-in intuitively.",
-              "Find the app pleasant and easy to use.",
-              "Find the overview helpful for self-reflection.",
-              "Can use the journal without feeling additional pressure."
+              "Can complete a check-in and understand how to skip a question.",
+              "Recognise which forms of rest might suit their needs without treating suggestions as instructions.",
+              "Understand the review without interpreting it as a diagnosis or score.",
+              "Find the experience easy to use, including keyboard and assistive-technology navigation."
             ],
-            "after": "Before a real product launch, protecting personal information and minimising the collection of sensitive data would be particularly important."
+            "after": "Before use with real personal information, privacy and secure storage, further accessibility checks and a professional content review would be essential."
           }
         ],
         [
+          "My contribution",
+          "My own product idea, exploratory market research, problem definition, product concept, prioritisation, UX/UI decisions and iterative development of an AI-assisted prototype."
+        ],
+        [
           "About the prototype",
-          "Fictional journal entries let you explore different usage scenarios. Changes last only during the current session and reset when switching scenarios."
+          "This portfolio prototype contains six fictional usage scenarios. Journal changes last only until reload or scenario change. It is not intended for sensitive personal data. The seven forms of rest are adapted from Saundra Dalton-Smith’s model. The content is for self-reflection, not medical advice.\n\nThe prototype has been reviewed and accepted by me; formal external user research has not yet been conducted."
         ]
       ]
     },
     "de": {
       "title": "Mindful Journal",
-      "intro": "Ein ruhiger Ort für kleine Momente der Selbstreflexion.",
+      "intro": "Kleine Momente für sich selbst – vom Check-in zum besseren Verständnis eigener Bedürfnisse.",
       "sections": [
         [
           "Die Herausforderung",
-          "Im Alltag bleibt oft wenig Raum, um innezuhalten und die eigenen Bedürfnisse wahrzunehmen. Gleichzeitig können digitale Angebote durch tägliche Ziele, Erinnerungen und Erfolgsserien auch zusätzlichen Druck erzeugen.\n\nMich interessiert, wie eine digitale Anwendung Menschen dazu einladen kann, sich bewusst Zeit für sich selbst zu nehmen – ohne das Gefühl, dabei etwas leisten zu müssen."
+          "Im Alltag bleibt oft wenig Raum, um innezuhalten und die eigenen Bedürfnisse wahrzunehmen. Gleichzeitig können digitale Angebote durch tägliche Ziele und Erfolgsserien zusätzlichen Druck erzeugen.\n\nMich interessiert, wie ein digitales Journal Selbstreflexion erleichtern kann, ohne dass das eigene Wohlbefinden zur Aufgabe wird."
         ],
         [
           "Für wen?",
-          "Menschen, die ihr eigenes Wohlbefinden bewusster wahrnehmen möchten und sich eine unkomplizierte Möglichkeit zur Selbstreflexion im Alltag wünschen."
+          "Menschen, die Gefühle, Energie und Bedürfnisse bewusster wahrnehmen möchten und sich eine unkomplizierte Möglichkeit zur Selbstreflexion im eigenen Tempo wünschen."
         ],
         [
           "Was ich herausfinden möchte",
-          "Kann ein einfaches digitales Journal dabei unterstützen, die eigene Stimmung, Energie und persönliche Bedürfnisse bewusster wahrzunehmen, ohne daraus eine weitere Verpflichtung zu machen?"
+          "Können ein kurzer Check-in und freiwillige Reflexionsfragen dabei unterstützen, eigene Bedürfnisse und unterschiedliche Formen der Erholung besser wahrzunehmen, ohne zusätzlichen Druck zu erzeugen?"
+        ],
+        [
+          "Von der Idee zur Weiterentwicklung",
+          "Version 1.0 konzentrierte sich auf Check-ins zu Stimmung und Energie, Journaleinträge, eine einminütige Pause und einen Rückblick.\n\nEin Yoga-Kurs mit einem Impuls zu den sieben Arten der Erholung regte mich dazu an, Müdigkeit nicht ausschließlich mit Schlaf in Verbindung zu bringen. Version 2.0 ergänzt einen bedürfnisorientierten Check-in, Bewegung als mögliches Bedürfnis, sieben Formen der Erholung und freiwillige alltagstaugliche Anregungen. Der Fokus verschiebt sich vom Festhalten des Befindens hin zur Frage, was einem guttun könnte."
+        ],
+        [
+          "Markt- und Wettbewerbsanalyse",
+          "Ich habe öffentlich verfügbare Informationen zu sieben direkten und angrenzenden Angeboten ausgewertet, darunter Stimmungstracker, geführte Journals und Angebote rund um Erholung. Kurze Check-ins und Reflexionsfragen sind etablierte Produktmuster; auch Bedürfnisse und die sieben Erholungsformen werden bereits in anderen Produkten aufgegriffen.\n\nMeine Positionierungshypothese verbindet einen kurzen, flexibel nutzbaren Check-in mit differenzierten Erholungsformen und einem druckfreien Nutzererlebnis. Diese explorative Recherche belegt keine Marktlücke."
         ],
         [
           "Was ich priorisiert habe",
           [
-            "Kurze Check-ins zu Stimmung und Energie",
-            "Persönliche Journaleinträge und Reflexion",
-            "Eine einminütige Achtsamkeitspause",
-            "Eine übersichtliche Darstellung des Wohlbefindens im Zeitverlauf"
+            "Einen dreistufigen Check-in zu Stimmung, Energie und Bedürfnissen mit der Möglichkeit, Fragen zu überspringen.",
+            "Ein Journal mit freien Notizen, Bearbeiten, Filtern und Löschen per Wischgeste mit Bestätigung.",
+            "Sieben Erholungsformen mit je einer Reflexionsfrage und zwei freiwilligen Alltagsimpulsen.",
+            "Vier zusätzliche Themen: Emotionen, Bedürfnisse, Grenzen und Selbstfürsorge.",
+            "Eine flexible Pause von einer, zwei oder drei Minuten mit optionalem Signalton und visuellem Abschluss.",
+            "Einen deskriptiven Rückblick über 7 oder 30 Tage zu festgehaltenen Bedürfnissen und Reflexionen."
           ]
         ],
         [
           "Produktentscheidungen",
-          "Mir war wichtig, einen ruhigen Ort zu schaffen, an dem Menschen selbst entscheiden können, wann und wie sie die Anwendung nutzen möchten.\n\nAuf Punktesysteme, tägliche Ziele und Erfolgsserien habe ich deshalb bewusst verzichtet. Auch Tage ohne Eintrag sollen sich nicht wie ein Misserfolg anfühlen.\n\nDrei unterschiedliche Datenzustände zeigen, wie sich die Anwendung vom ersten Check-in über einzelne Einträge bis zu einer längerfristigen Übersicht entwickelt."
+          "Auf Punkte, Erfolgsserien, verpflichtende Aufgaben und automatisierte Diagnosen habe ich bewusst verzichtet. Bewegung kann für manche Menschen erholsam sein; Nutzer wählen ihre Bedürfnisse selbst, statt eine vorgegebene Antwort zu erhalten.\n\nReflexionsfragen lassen sich auch ohne schriftlichen Eintrag nutzen. Der Rückblick zeigt dokumentierte Angaben und keine Bewertung des Gesundheitszustands oder Erklärung seiner Ursachen."
         ],
         [
           "Was ich weiterentwickelt habe",
-          "Bei der Gestaltung habe ich darauf geachtet, eine angenehme, zurückhaltende Farbwelt mit guter Lesbarkeit zu verbinden.\n\nWährend der Prototypentwicklung habe ich Schriftstärken, Farbkontraste und die visuelle Hierarchie überarbeitet. Außerdem habe ich die unterschiedlichen Ansichten klarer voneinander abgegrenzt, um die Orientierung zu erleichtern."
+          "Durch wiederholte Prototypentests habe ich unter anderem Zurück-Navigation, Überspringen und Abbrechen, Journalfilter, Timer und dessen Feedback sowie das Verhalten bei mobilen Texteingaben überarbeitet.\n\nAus der ursprünglichen Rosé-Farbwelt entstand ein ruhiges Design in Waldgrün und Creme. Ich habe redundante Texte reduziert und Daten verständlicher beschriftet. Kontrastberechnungen, semantische Prüfungen und automatisierte Funktionstests umfassten 55 erzeugte Ansichten und Datenzustände. Signalton und Wischgeste habe ich auf meinem iPhone bestätigt. Vollständige Geräte- und Screenreader-Tests stehen noch aus."
         ],
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests würde ich gerne herausfinden, ob Menschen:",
+            "lead": "In weiteren explorativen Nutzertests mit etwa fünf Personen möchte ich herausfinden, ob Menschen:",
             "items": [
-              "Einen ersten Check-in intuitiv durchführen können.",
-              "Die Anwendung als angenehm und unkompliziert empfinden.",
-              "Die Übersicht als hilfreich für ihre Selbstreflexion wahrnehmen.",
-              "Das Journal nutzen können, ohne zusätzlichen Druck zu empfinden."
+              "Den Check-in eigenständig durchführen und Fragen bewusst überspringen können.",
+              "Passende Erholungsformen erkennen, ohne die Anregungen als Pflicht zu verstehen.",
+              "Den Rückblick verstehen, ohne ihn als Diagnose oder Bewertung zu interpretieren.",
+              "Die Anwendung auch mit Tastatur und assistiven Technologien gut nutzen können."
             ],
-            "after": "Vor einem realen Produktstart wären insbesondere der Schutz persönlicher Informationen und ein datensparsamer Umgang mit sensiblen Einträgen wichtig."
+            "after": "Vor einer Nutzung mit echten persönlichen Daten wären Datenschutz und sichere Speicherung, weitere Barrierefreiheitstests sowie eine fachliche Inhaltsprüfung wesentlich."
           }
         ],
         [
+          "Mein Beitrag",
+          "Eigenständige Produktidee, explorative Marktanalyse, Problemdefinition, Produktkonzeption, Priorisierung, UX/UI-Entscheidungen und iterative Weiterentwicklung eines KI-gestützt umgesetzten Prototyps."
+        ],
+        [
           "Zum Prototyp",
-          "Anhand fiktiver Journaleinträge lassen sich unterschiedliche Nutzungsszenarien ausprobieren. Änderungen bleiben während der aktuellen Sitzung erhalten und werden beim Szenariowechsel zurückgesetzt."
+          "Sechs fiktive Nutzungsszenarien ermöglichen das Ausprobieren der Anwendung. Änderungen bleiben bis zum Neuladen oder Szenariowechsel erhalten. Der Portfolio-Prototyp ist nicht für sensible persönliche Daten vorgesehen. Die sieben Formen der Erholung orientieren sich am Modell von Saundra Dalton-Smith und dienen der Selbstreflexion, nicht der medizinischen Beratung.\n\nDer Prototyp wurde von mir geprüft und abgenommen; formale externe Nutzerforschung steht noch aus."
         ]
       ]
     }
@@ -584,6 +612,14 @@ export default function Portfolio() {
                   <div className="health-comparison">
                     <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
                     <figure><img src="/projects/health-in-minutes-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit praktischen Impulsen':'Illustrated cover of the second version with practical ideas'} width={1341} height={1173} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Wissen & Umsetzung':'Knowledge & action'}</figcaption></figure>
+                  </div>
+                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
+                </>}
+
+                {activeCase==='journal' && i===3 && <>
+                  <div className="health-comparison">
+                    <figure><img src="/projects/mindful-journal-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version mit Check-in und Verlauf':'Illustrated cover of the first version with check-in and overview'} width={1344} height={1170} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Check-in & Reflexion':'Check-in & reflection'}</figcaption></figure>
+                    <figure><img src="/projects/mindful-journal-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit Erholungsformen und Bedürfnisrückblick':'Illustrated cover of the second version with rest types and a needs review'} width={1344} height={1170} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Bedürfnisse & Erholung':'Needs & recovery'}</figcaption></figure>
                   </div>
                   <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
                 </>}
