@@ -283,7 +283,7 @@ const caseStudies = {
         ],
         [
           "Product decisions",
-          "I wanted the app to remain easy to get started with, even as I developed it further. Instead of adding all seven types of rest to the check-in, I created a separate area for them. This allows people to choose whether they want to write in their journal or explore rest in more detail.\n\nI added movement as another option in the check-in. Anyone who prefers not to answer a question can skip it.\n\nAs with Health in Minutes, I deliberately left out points, daily goals and streaks. The review is not about rating good or bad days, but about looking back at personal entries and reflecting on them."
+          "I wanted the app to remain easy to get started with, even as I developed it further. Instead of adding all seven types of rest to the check-in, I created a separate area for them. This allows people to choose whether they want to write in their journal or explore rest in more detail.\n\nI added movement as another option in the check-in. Anyone who prefers not to answer a question can skip it.\n\nI deliberately left out points, daily goals and streaks. The review is not about rating good or bad days, but about looking back at personal entries and reflecting on them."
         ],
         [
           "What I refined",
@@ -348,7 +348,7 @@ const caseStudies = {
         ],
         [
           "Produktentscheidungen",
-          "Mir war wichtig, dass der Einstieg in die Anwendung auch nach der Weiterentwicklung einfach bleibt. Deshalb habe ich die sieben Erholungsformen nicht in den Check-in integriert, sondern einen eigenen Bereich dafür geschaffen. So können Nutzer selbst entscheiden, ob sie gerade etwas im Journal festhalten oder sich näher mit dem Thema Erholung beschäftigen möchten.\n\nBewegung habe ich als weitere Antwortmöglichkeit im Check-in ergänzt. Wer eine Frage nicht beantworten möchte, kann sie überspringen.\n\nWie bei Health in Minutes habe ich bewusst auf Punktesysteme, tägliche Ziele und Erfolgsserien verzichtet. Auch im Rückblick geht es nicht darum, gute oder schlechte Tage zu bewerten, sondern die eigenen Einträge noch einmal anzusehen und sich damit auseinanderzusetzen."
+          "Mir war wichtig, dass der Einstieg in die Anwendung auch nach der Weiterentwicklung einfach bleibt. Deshalb habe ich die sieben Erholungsformen nicht in den Check-in integriert, sondern einen eigenen Bereich dafür geschaffen. So können Nutzer selbst entscheiden, ob sie gerade etwas im Journal festhalten oder sich näher mit dem Thema Erholung beschäftigen möchten.\n\nBewegung habe ich als weitere Antwortmöglichkeit im Check-in ergänzt. Wer eine Frage nicht beantworten möchte, kann sie überspringen.\n\nAuf Punktesysteme, tägliche Ziele und Erfolgsserien habe ich bewusst verzichtet. Auch im Rückblick geht es nicht darum, gute oder schlechte Tage zu bewerten, sondern die eigenen Einträge noch einmal anzusehen und sich damit auseinanderzusetzen."
         ],
         [
           "Was ich weiterentwickelt habe",
