@@ -8,34 +8,6 @@ const links = {
 
 const projects = [
   {
-    "name": "Health in Minutes",
-    "cover": "/projects/health-in-minutes-v2-illustrated.webp",
-    "coverWidth": 1341,
-    "coverHeight": 1173,
-    "alt": {
-      "de": "Illustriertes Health-in-Minutes-Cover mit Alltagsempfehlungen, Lerninhalten und Petrol-Farbwelt",
-      "en": "Illustrated Health in Minutes cover featuring everyday suggestions and learning topics in a soft petrol colour palette"
-    },
-    "type": {
-      "en": "Digital Health · Product Concept & Prototyping",
-      "de": "Digital Health · Produktkonzept & Prototyping"
-    },
-    "description": {
-      "de": "Gesundheitswissen und kleine Impulse für den Alltag. Mit Health in Minutes möchte ich herausfinden, wie digitale Angebote Menschen dabei unterstützen können, sich eine gute gesundheitliche Basis aufzubauen – auch an Tagen, an denen wenig Zeit oder Energie zur Verfügung steht.",
-      "en": "Health knowledge and small ideas for everyday life. With Health in Minutes, I want to explore how digital tools can help people build a foundation for their health – even on days when time or energy is limited."
-    },
-    "stack": [
-      "Digital Health",
-      "Health Literacy",
-      "Product Management",
-      "MVP",
-      "UX/UI"
-    ],
-    "url": "https://health-in-minutes.vercel.app/",
-    "repo": "https://github.com/annidrumm/health-in-minutes",
-    "style": "health"
-  },
-  {
     "name": "Mindful Journal",
     "cover": "/projects/mindful-journal-v2-illustrated.webp",
     "coverWidth": 1344,
@@ -49,19 +21,48 @@ const projects = [
       "de": "Digital Health · Produktkonzept & Prototyping"
     },
     "description": {
-      "en": "A digital journal for small breaks in everyday life. With Mindful Journal, I want to explore how people can better understand their own needs and discover ways to rest that suit them.",
-      "de": "Ein digitales Journal für kleine Auszeiten im Alltag. Mit Mindful Journal möchte ich herausfinden, wie Menschen ihre eigenen Bedürfnisse besser erkennen und passende Möglichkeiten der Erholung für sich entdecken können."
+      "de": "Mich interessiert, wie Menschen besser erkennen können, was ihnen zur Erholung guttut. Mindful Journal verbindet dafür einen kurzen Check-in mit Reflexionsfragen und konkreten Ideen für den Alltag.",
+      "en": "I’m interested in how people can better understand what helps them rest. Mindful Journal combines a short check-in with reflection questions and practical ideas for everyday life."
     },
     "stack": [
       "Digital Health",
       "Mental Wellbeing",
-      "Product Concept",
+      "Product Discovery",
+      "Product Management",
       "Accessibility",
       "UX/UI"
     ],
     "url": "https://my-mindful-journal.vercel.app/",
     "repo": "https://github.com/annidrumm/mindful-journal",
     "style": "journal"
+  },
+  {
+    "name": "Health in Minutes",
+    "cover": "/projects/health-in-minutes-v2-illustrated.webp",
+    "coverWidth": 1341,
+    "coverHeight": 1173,
+    "alt": {
+      "de": "Illustriertes Health-in-Minutes-Cover mit Alltagsempfehlungen, Lerninhalten und Petrol-Farbwelt",
+      "en": "Illustrated Health in Minutes cover featuring everyday suggestions and learning topics in a soft petrol colour palette"
+    },
+    "type": {
+      "en": "Digital Health · Product Concept & Prototyping",
+      "de": "Digital Health · Produktkonzept & Prototyping"
+    },
+    "description": {
+      "de": "Gesundheitswissen im Alltag umzusetzen, ist nicht immer einfach. Mit Health in Minutes wollte ich ausprobieren, wie kurze Lerneinheiten und kleine Aktivitäten Menschen dabei unterstützen können – auch an Tagen mit wenig Zeit oder Energie.",
+      "en": "Putting health knowledge into practice in everyday life isn’t always easy. With Health in Minutes, I wanted to explore how short lessons and small activities can help people do this, even on days when time or energy is limited."
+    },
+    "stack": [
+      "Digital Health",
+      "Health Literacy",
+      "Product Management",
+      "MVP",
+      "UX/UI"
+    ],
+    "url": "https://health-in-minutes.vercel.app/",
+    "repo": "https://github.com/annidrumm/health-in-minutes",
+    "style": "health"
   },
   {
     "name": "Recipe Search",
@@ -75,8 +76,8 @@ const projects = [
       "de": "Eigenes Entwicklungsprojekt"
     },
     "description": {
-      "en": "A responsive web application that makes everyday recipe discovery easier. The project connects recipe data from an external API with a clear interface for ingredients, cooking times and servings.",
-      "de": "Eine responsive Webanwendung, die die Rezeptsuche im Alltag erleichtert. Das Projekt verbindet Rezeptdaten aus einer externen API mit einer übersichtlichen Darstellung von Zutaten, Zubereitungszeiten und Portionsangaben."
+      "de": "Eine responsive Webanwendung zur Rezeptsuche. Bei der Entwicklung lag mein Fokus darauf, externe Rezeptdaten übersichtlich und nutzerfreundlich aufzubereiten.",
+      "en": "A responsive web application for finding recipes. My focus was on presenting external recipe data in a clear, user-friendly way."
     },
     "stack": [
       "Frontend Development",
@@ -102,8 +103,8 @@ const projects = [
       "de": "Abschlussprojekt Softwareentwicklung · 2020"
     },
     "description": {
-      "en": "From the first idea through design to implementation: a mobile-first application that helps brands discover relevant creators. I developed it during my software development training and refined it later on.",
-      "de": "Von der ersten Idee über das Design bis zur technischen Umsetzung: eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Sie entstand während meiner Weiterbildung zur Softwareentwicklerin. Später habe ich sie weiterentwickelt."
+      "de": "Eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Das Projekt entstand während meiner Weiterbildung zur Softwareentwicklerin – von der ersten Produktidee über das Design bis zur technischen Umsetzung. Später habe ich es weiterentwickelt.",
+      "en": "A mobile-first application that helps brands discover relevant creators. I developed it during my software development training, from the initial product idea through design to implementation, and refined it later on."
     },
     "stack": [
       "Product Concept",
@@ -512,6 +513,7 @@ export default function Portfolio() {
   }
   const t = copy[lang];
   const activeStudy = activeCase ? caseStudies[activeCase][lang] : null;
+  const caseContribution = activeStudy?.sections.find(([heading])=>heading===(lang==='de'?'Mein Beitrag':'My contribution'));
   const renderProjects = items => items.map(p => (
               <article className={'project '+p.style} key={p.name}>
                 <External href={p.url} className="cover" label={p.name+' — '+t.demo+' ('+t.newTab+')'}>
@@ -603,7 +605,11 @@ export default function Portfolio() {
                 {activeStudy && <p className="case-intro">{activeStudy.intro}</p>}
               </div>
               {activeStudy && <div className="case-content">
-              {activeStudy.sections.map(([heading,body],i)=><section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
+              <dl className="case-overview" aria-label={lang==='de'?'Projektübersicht':'Project overview'}>
+                <div><dt>{lang==='de'?'Status':'Status'}</dt><dd>{lang==='de'?'Interaktiver Prototyp 2.0':'Interactive prototype 2.0'}</dd></div>
+                {caseContribution && <div><dt>{caseContribution[0]}</dt><dd>{caseContribution[1]}</dd></div>}
+              </dl>
+              {activeStudy.sections.map(([heading,body],i)=>heading===caseContribution?.[0]?null:<section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
                 <h3>{heading}</h3>
                 <CaseBody body={body} />
                 {activeCase==='health' && i===3 && <>
