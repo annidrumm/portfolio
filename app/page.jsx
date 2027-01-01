@@ -164,14 +164,14 @@ const caseStudies = {
         [
           "Next steps",
           {
-            "lead": "In further user tests with three to four people, I would like to find out whether people:",
+            "lead": "If the opportunity arises, I would like to try the app with one to three people. I’m particularly interested in whether they:",
             "items": [
               "Can find a suitable activity independently and quickly.",
               "Find the recommendations helpful and practical in everyday life.",
               "Understand the connection between learning content and everyday action.",
               "Experience the app as supportive rather than as additional pressure."
             ],
-            "after": "Before a real product launch, the health content would also need to be reviewed by qualified professionals."
+            "after": "Health in Minutes is a personal project. I’m not planning a commercial launch. For real-world use, more extensive user testing and a professional review of the health content would be important, among other steps."
           }
         ],
         [
@@ -180,7 +180,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "The interactive demo uses fictional data to explore different usage states. So far, I have carried out my own prototype tests and automated functional checks. Qualitative user interviews are still planned.\n\nThe content is for health education and does not replace individual medical advice."
+          "The interactive demo uses fictional data to explore different usage states. So far, I have carried out my own prototype tests and automated functional checks. I have not conducted external user interviews.\n\nThe content is for health education and does not replace individual medical advice."
         ]
       ]
     },
@@ -225,14 +225,14 @@ const caseStudies = {
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests mit drei bis vier Personen möchte ich herausfinden, ob Menschen:",
+            "lead": "Wenn sich die Gelegenheit ergibt, würde ich die Anwendung gerne mit ein bis drei Personen ausprobieren. Mich interessiert dabei vor allem, ob sie:",
             "items": [
               "Eigenständig und schnell eine passende Aktivität finden.",
               "Die Empfehlungen als hilfreich und alltagstauglich empfinden.",
               "Den Zusammenhang zwischen Lerninhalten und praktischer Umsetzung verstehen.",
               "Die Anwendung als unterstützend und nicht als zusätzlichen Leistungsdruck wahrnehmen."
             ],
-            "after": "Vor einem realen Produktstart wäre außerdem eine fachliche Prüfung der Gesundheitsinhalte wichtig."
+            "after": "Health in Minutes ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für einen tatsächlichen Einsatz wären unter anderem umfangreichere Nutzertests und eine fachliche Prüfung der Gesundheitsinhalte wichtig."
           }
         ],
         [
@@ -241,7 +241,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Die interaktive Demo ermöglicht es, unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests. Qualitative Nutzerinterviews stehen noch aus.\n\nDie Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
+          "Die interaktive Demo ermöglicht es, unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests. Externe Nutzerinterviews habe ich bisher nicht durchgeführt.\n\nDie Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
         ]
       ]
     }
@@ -269,7 +269,7 @@ const caseStudies = {
         ],
         [
           "Looking at other products",
-          "As I developed the product further, I looked at publicly available information on seven offerings in journaling, wellbeing and rest. Many already use short check-ins or reflection questions, and there are also products that explore rest.\n\nWhat interests me most is how a journal and practical ideas for rest can work well together. I want to find out in further user tests whether this combination is valuable to people."
+          "As I developed the product further, I looked at publicly available information on seven offerings in journaling, wellbeing and rest. Many already use short check-ins or reflection questions, and there are also products that explore rest.\n\nWhat interests me most is how a journal and practical ideas for rest can work well together. I would be interested in hearing whether people find this combination useful."
         ],
         [
           "What I prioritised",
@@ -292,14 +292,14 @@ const caseStudies = {
         [
           "Next steps",
           {
-            "lead": "In further user tests with about five people, I would like to find out whether people:",
+            "lead": "If the opportunity arises, I would like to try the app with one to three people. I’m particularly interested in whether they:",
             "items": [
               "Can find their way around the app without additional guidance.",
               "Understand the suggestions for rest and find ideas that suit their everyday lives.",
               "Can use the review to see which needs they have recorded.",
               "Experience the application as helpful rather than as another task in everyday life."
             ],
-            "after": "Before use with real personal data, secure storage, further accessibility testing and a professional review of the content would also be important. Data protection would need to be considered from the outset."
+            "after": "Mindful Journal is a personal project. I’m not planning a commercial launch. For use with real personal data, more extensive user testing, data protection, secure storage, further accessibility testing and a professional review of the content would be important."
           }
         ],
         [
@@ -308,7 +308,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "The interactive demo offers six different usage states with fictional data. Changes reset on reload or scenario change. So far, I have carried out my own prototype tests and automated functional checks, including checks of 55 generated views and data states. Qualitative user interviews and full accessibility testing are still planned.\n\nThe seven types of rest draw on Saundra Dalton-Smith’s model. The content is for self-reflection, not individual medical advice. The prototype is not intended for sensitive personal information."
+          "The interactive demo offers six different usage states with fictional data. Changes reset on reload or scenario change. So far, I have carried out my own prototype tests and automated functional checks, including checks of 55 generated views and data states. I have not conducted external user interviews or a comprehensive accessibility assessment.\n\nThe seven types of rest draw on Saundra Dalton-Smith’s model. The content is for self-reflection, not individual medical advice. The prototype is not intended for sensitive personal information."
         ]
       ]
     },
@@ -334,7 +334,7 @@ const caseStudies = {
         ],
         [
           "Blick auf andere Angebote",
-          "Bei der Weiterentwicklung habe ich mir sieben Angebote aus den Bereichen Journaling, Wohlbefinden und Erholung anhand öffentlich verfügbarer Informationen angeschaut. Viele dieser Angebote arbeiten bereits mit kurzen Check-ins oder Reflexionsfragen. Auch Ansätze zum Thema Erholung gibt es bereits.\n\nMich interessiert deshalb vor allem, wie sich ein Journal und konkrete Anregungen zur Erholung sinnvoll miteinander verbinden lassen. Ob diese Verbindung für Nutzer einen Mehrwert bietet, möchte ich in weiteren Nutzertests herausfinden."
+          "Bei der Weiterentwicklung habe ich mir sieben Angebote aus den Bereichen Journaling, Wohlbefinden und Erholung anhand öffentlich verfügbarer Informationen angeschaut. Viele dieser Angebote arbeiten bereits mit kurzen Check-ins oder Reflexionsfragen. Auch Ansätze zum Thema Erholung gibt es bereits.\n\nMich interessiert deshalb vor allem, wie sich ein Journal und konkrete Anregungen zur Erholung sinnvoll miteinander verbinden lassen. Ob diese Verbindung für Nutzer hilfreich ist, wäre für mich eine interessante Frage für erstes Feedback."
         ],
         [
           "Was ich priorisiert habe",
@@ -357,14 +357,14 @@ const caseStudies = {
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests mit etwa fünf Personen möchte ich herausfinden, ob Menschen:",
+            "lead": "Wenn sich die Gelegenheit ergibt, würde ich die Anwendung gerne mit ein bis drei Personen ausprobieren. Mich interessiert dabei vor allem, ob sie:",
             "items": [
               "Sich ohne zusätzliche Erklärung in der Anwendung zurechtfinden.",
               "Die Anregungen zur Erholung verstehen und passende Ideen für ihren Alltag finden.",
               "Im Rückblick nachvollziehen können, welche Bedürfnisse sie bereits festgehalten haben.",
               "Die Anwendung als hilfreich und nicht als zusätzliche Aufgabe im Alltag empfinden."
             ],
-            "after": "Vor einer Nutzung mit echten persönlichen Daten wären außerdem eine sichere Speicherung, weitere Barrierefreiheitstests und eine fachliche Prüfung der Inhalte wichtig. Datenschutz wäre dabei von Anfang an zu berücksichtigen."
+            "after": "Mindful Journal ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für eine Nutzung mit echten persönlichen Daten wären unter anderem umfangreichere Nutzertests, Datenschutz, sichere Speicherung, weitere Barrierefreiheitstests und eine fachliche Prüfung der Inhalte wichtig."
           }
         ],
         [
@@ -373,7 +373,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Die interaktive Demo ermöglicht es, sechs unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Änderungen gehen beim Neuladen oder beim Wechsel des Szenarios verloren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests, darunter Prüfungen von 55 erzeugten Ansichten und Datenzuständen. Qualitative Nutzerinterviews und eine vollständige Barrierefreiheitsprüfung stehen noch aus.\n\nDie sieben Erholungsformen orientieren sich am Modell von Saundra Dalton-Smith. Die Inhalte dienen der Selbstreflexion und ersetzen keine individuelle medizinische Beratung. Der Prototyp ist nicht für sensible persönliche Daten vorgesehen."
+          "Die interaktive Demo ermöglicht es, sechs unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Änderungen gehen beim Neuladen oder beim Wechsel des Szenarios verloren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests, darunter Prüfungen von 55 erzeugten Ansichten und Datenzuständen. Externe Nutzerinterviews und eine vollständige Barrierefreiheitsprüfung habe ich bisher nicht durchgeführt.\n\nDie sieben Erholungsformen orientieren sich am Modell von Saundra Dalton-Smith. Die Inhalte dienen der Selbstreflexion und ersetzen keine individuelle medizinische Beratung. Der Prototyp ist nicht für sensible persönliche Daten vorgesehen."
         ]
       ]
     }
