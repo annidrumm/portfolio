@@ -98,15 +98,16 @@ const projects = [
       "de": "Illustriertes Influencer-Finder-Cover mit Start- und Creator-Suchansicht vor violettem Hintergrund"
     },
     "type": {
-      "en": "Final project · 2020",
-      "de": "Abschlussprojekt · 2020"
+      "en": "Final project in software development · 2020",
+      "de": "Abschlussprojekt Softwareentwicklung · 2020"
     },
     "description": {
-      "en": "From the first idea through design to implementation: a mobile-first application that helps brands discover relevant creators. Originally developed as my final project and refined later on.",
-      "de": "Von der ersten Idee über das Design bis zur technischen Umsetzung: eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Sie entstand als mein Abschlussprojekt und wurde später weiterentwickelt."
+      "en": "From the first idea through design to implementation: a mobile-first application that helps brands discover relevant creators. I developed it during my software development training and refined it later on.",
+      "de": "Von der ersten Idee über das Design bis zur technischen Umsetzung: eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Sie entstand während meiner Weiterbildung zur Softwareentwicklerin. Später habe ich sie weiterentwickelt."
     },
     "stack": [
       "Product Concept",
+      "Frontend Development",
       "Mobile First",
       "UX/UI",
       "React",
