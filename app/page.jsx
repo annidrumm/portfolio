@@ -37,20 +37,20 @@ const projects = [
   },
   {
     "name": "Mindful Journal",
-    "cover": "/projects/mindful-journal-2026.webp",
+    "cover": "/projects/mindful-journal-v2-illustrated.webp",
     "coverWidth": 1344,
     "coverHeight": 1170,
     "alt": {
-      "en": "Illustrated Mindful Journal cover showing a mood and energy check-in and wellbeing insights on a rose background",
-      "de": "Illustriertes Mindful-Journal-Cover mit Stimmungs- und Energie-Check-in und Verlauf des Wohlbefindens auf roséfarbenem Hintergrund"
+      "en": "Illustrated Mindful Journal 2.0 cover showing types of rest and a needs review in forest green",
+      "de": "Illustriertes Mindful-Journal-2.0-Cover mit Erholungsformen und Bedürfnisrückblick in Waldgrün"
     },
     "type": {
       "en": "Digital Health · Product Concept & Prototyping",
       "de": "Digital Health · Produktkonzept & Prototyping"
     },
     "description": {
-      "en": "A digital journal for small moments of reflection. I’m interested in how digital tools can help people become more aware of their own wellbeing, without adding pressure to perform.",
-      "de": "Ein digitales Journal für kleine Momente der Selbstreflexion. Mich interessiert, wie digitale Angebote Menschen dabei unterstützen können, ihr eigenes Wohlbefinden bewusster wahrzunehmen – ganz ohne zusätzlichen Leistungsdruck."
+      "en": "A digital journal for small breaks in everyday life. With Mindful Journal, I want to explore how people can better understand their own needs and discover ways to rest that suit them.",
+      "de": "Ein digitales Journal für kleine Auszeiten im Alltag. Mit Mindful Journal möchte ich herausfinden, wie Menschen ihre eigenen Bedürfnisse besser erkennen und passende Möglichkeiten der Erholung für sich entdecken können."
     },
     "stack": [
       "Digital Health",
@@ -164,14 +164,14 @@ const caseStudies = {
         [
           "Next steps",
           {
-            "lead": "In further user tests with three to four people, I would like to find out whether people:",
+            "lead": "If the opportunity arises, I would like to try the app with one to three people. I’m particularly interested in whether they:",
             "items": [
               "Can find a suitable activity independently and quickly.",
               "Find the recommendations helpful and practical in everyday life.",
               "Understand the connection between learning content and everyday action.",
               "Experience the app as supportive rather than as additional pressure."
             ],
-            "after": "Before a real product launch, the health content would also need to be reviewed by qualified professionals."
+            "after": "Health in Minutes is a personal project. I’m not planning a commercial launch. For real-world use, more extensive user testing and a professional review of the health content would be important, among other steps."
           }
         ],
         [
@@ -180,7 +180,7 @@ const caseStudies = {
         ],
         [
           "About the prototype",
-          "The interactive demo uses fictional data to explore different usage states. So far, I have carried out my own prototype tests and automated functional checks. Qualitative user interviews are still planned.\n\nThe content is for health education and does not replace individual medical advice."
+          "The interactive demo uses fictional data to explore different usage states. So far, I have carried out my own prototype tests and automated functional checks. I have not conducted external user interviews.\n\nThe content is for health education and does not replace individual medical advice."
         ]
       ]
     },
@@ -225,14 +225,14 @@ const caseStudies = {
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests mit drei bis vier Personen möchte ich herausfinden, ob Menschen:",
+            "lead": "Wenn sich die Gelegenheit ergibt, würde ich die Anwendung gerne mit ein bis drei Personen ausprobieren. Mich interessiert dabei vor allem, ob sie:",
             "items": [
               "Eigenständig und schnell eine passende Aktivität finden.",
               "Die Empfehlungen als hilfreich und alltagstauglich empfinden.",
               "Den Zusammenhang zwischen Lerninhalten und praktischer Umsetzung verstehen.",
               "Die Anwendung als unterstützend und nicht als zusätzlichen Leistungsdruck wahrnehmen."
             ],
-            "after": "Vor einem realen Produktstart wäre außerdem eine fachliche Prüfung der Gesundheitsinhalte wichtig."
+            "after": "Health in Minutes ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für einen tatsächlichen Einsatz wären unter anderem umfangreichere Nutzertests und eine fachliche Prüfung der Gesundheitsinhalte wichtig."
           }
         ],
         [
@@ -241,7 +241,7 @@ const caseStudies = {
         ],
         [
           "Zum Prototyp",
-          "Die interaktive Demo ermöglicht es, unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests. Qualitative Nutzerinterviews stehen noch aus.\n\nDie Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
+          "Die interaktive Demo ermöglicht es, unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests. Externe Nutzerinterviews habe ich bisher nicht durchgeführt.\n\nDie Inhalte dienen der Gesundheitsbildung und ersetzen keine individuelle medizinische Beratung."
         ]
       ]
     }
@@ -249,105 +249,131 @@ const caseStudies = {
   "journal": {
     "en": {
       "title": "Mindful Journal",
-      "intro": "A quiet space for small moments of reflection.",
+      "intro": "Small moments for yourself.",
       "sections": [
         [
           "The challenge",
-          "Everyday life often leaves little room to pause and notice our own needs. At the same time, digital tools can create additional pressure through daily goals, reminders and streaks.\n\nI’m interested in how a digital experience can invite people to take time for themselves, without feeling they have to achieve something."
+          "When we feel tired, we often assume we need more sleep. But sometimes going for a walk or talking to a friend can help us feel better, too.\n\nOn busy days in particular, we don’t always take the time to think about what might help us."
         ],
         [
           "Who it is for",
-          "People who want to become more aware of their own wellbeing and are looking for an uncomplicated way to reflect in everyday life."
+          "People who would like to take more time for themselves in everyday life and better understand what helps them feel well."
         ],
         [
           "What I want to find out",
-          "Can a simple digital journal help people become more aware of their mood, energy and personal needs without turning into another obligation?"
+          "How can a digital journal help people better understand their own needs and discover ways to rest that suit them?"
+        ],
+        [
+          "From idea to iteration",
+          "The original focus of Mindful Journal was on noticing mood and energy through a short check-in and keeping personal thoughts in a journal.\n\nDuring a yoga class, I came across the seven types of rest. I found it particularly interesting that rest can also be active. For example, some people find it easier to unwind by going for a walk or exercising.\n\nThis gave me the idea of adding different ways to rest to the journal. People can now not only record how they feel, but also discover ideas for everyday life."
+        ],
+        [
+          "Looking at other products",
+          "As I developed the product further, I looked at publicly available information on seven offerings in journaling, wellbeing and rest. Many already use short check-ins or reflection questions, and there are also products that explore rest.\n\nWhat interests me most is how a journal and practical ideas for rest can work well together. I would be interested in hearing whether people find this combination useful."
         ],
         [
           "What I prioritised",
           [
-            "Short mood and energy check-ins",
-            "Personal journal entries and reflection",
-            "A one-minute mindfulness pause",
-            "A clear overview of wellbeing over time"
+            "A short check-in about mood, energy and needs.",
+            "Seven types of rest with reflection questions and practical ideas for everyday life.",
+            "A journal for personal thoughts and optional guided reflection on other topics.",
+            "A short break of one, two or three minutes, with an optional end sound.",
+            "A review of personal entries and recorded needs over the last 7 or 30 days."
           ]
         ],
         [
           "Product decisions",
-          "I wanted to create a calm space where people can decide for themselves when and how they use the app.\n\nI deliberately left out points, daily goals and streaks. Days without entries should not feel like a failure.\n\nThree different data states show how the experience evolves from the first check-in through early entries to a longer-term overview."
+          "I wanted the app to remain easy to get started with, even as I developed it further. Instead of adding all seven types of rest to the check-in, I created a separate area for them. This allows people to choose whether they want to write in their journal or explore rest in more detail.\n\nI added movement as another option in the check-in. Anyone who prefers not to answer a question can skip it.\n\nI deliberately left out points, daily goals and streaks. The review is not about rating good or bad days, but about looking back at personal entries and reflecting on them."
         ],
         [
           "What I refined",
-          "In the design, I wanted to combine a soft, understated colour palette with good readability.\n\nDuring prototyping, I refined font weights, colour contrasts and the visual hierarchy. I also made the different views more distinct to make navigation easier."
+          "While testing the interactive prototype repeatedly, I paid particular attention to navigation and ease of use on mobile. I refined the back navigation and added the option to delete a journal entry directly from the overview with a swipe. Entries can also be deleted without swiping.\n\nI wondered whether a one-minute break was right for everyone, so I added three duration options. An optional sound and visible feedback indicate when the break has ended. I tested the sound and swipe gesture on my iPhone.\n\nI also refined the wording, colour contrast and visual design step by step. I wanted the app to feel calm while remaining clear and easy to read."
         ],
         [
           "Next steps",
           {
-            "lead": "In further user tests, I would like to find out whether people:",
+            "lead": "If the opportunity arises, I would like to try the app with one to three people. I’m particularly interested in whether they:",
             "items": [
-              "Can complete their first check-in intuitively.",
-              "Find the app pleasant and easy to use.",
-              "Find the overview helpful for self-reflection.",
-              "Can use the journal without feeling additional pressure."
+              "Can find their way around the app without additional guidance.",
+              "Understand the suggestions for rest and find ideas that suit their everyday lives.",
+              "Can use the review to see which needs they have recorded.",
+              "Experience the application as helpful rather than as another task in everyday life."
             ],
-            "after": "Before a real product launch, protecting personal information and minimising the collection of sensitive data would be particularly important."
+            "after": "Mindful Journal is a personal project. I’m not planning a commercial launch. For use with real personal data, more extensive user testing, data protection, secure storage, further accessibility testing and a professional review of the content would be important."
           }
         ],
         [
+          "My contribution",
+          "My own product idea, exploratory market research, problem definition, product concept, prioritisation, UX/UI and iterative development of an AI-assisted prototype."
+        ],
+        [
           "About the prototype",
-          "Fictional journal entries let you explore different usage scenarios. Changes last only during the current session and reset when switching scenarios."
+          "The interactive demo offers six different usage states with fictional data. Changes reset on reload or scenario change. So far, I have carried out my own prototype tests and automated functional checks, including checks of 55 generated views and data states. I have not conducted external user interviews or a comprehensive accessibility assessment.\n\nThe seven types of rest draw on Saundra Dalton-Smith’s model. The content is for self-reflection, not individual medical advice. The prototype is not intended for sensitive personal information."
         ]
       ]
     },
     "de": {
       "title": "Mindful Journal",
-      "intro": "Ein ruhiger Ort für kleine Momente der Selbstreflexion.",
+      "intro": "Kleine Momente für sich selbst.",
       "sections": [
         [
           "Die Herausforderung",
-          "Im Alltag bleibt oft wenig Raum, um innezuhalten und die eigenen Bedürfnisse wahrzunehmen. Gleichzeitig können digitale Angebote durch tägliche Ziele, Erinnerungen und Erfolgsserien auch zusätzlichen Druck erzeugen.\n\nMich interessiert, wie eine digitale Anwendung Menschen dazu einladen kann, sich bewusst Zeit für sich selbst zu nehmen – ohne das Gefühl, dabei etwas leisten zu müssen."
+          "Wenn wir müde sind, denken wir häufig zuerst daran, dass wir mehr Schlaf brauchen. Dabei kann uns manchmal auch ein Spaziergang oder ein Gespräch mit einer Freundin guttun.\n\nGerade an stressigen Tagen nehmen wir uns aber nicht immer die Zeit, um darüber nachzudenken, was uns helfen könnte."
         ],
         [
           "Für wen?",
-          "Menschen, die ihr eigenes Wohlbefinden bewusster wahrnehmen möchten und sich eine unkomplizierte Möglichkeit zur Selbstreflexion im Alltag wünschen."
+          "Menschen, die sich im Alltag mehr Zeit für sich selbst nehmen und besser verstehen möchten, was ihnen guttut."
         ],
         [
           "Was ich herausfinden möchte",
-          "Kann ein einfaches digitales Journal dabei unterstützen, die eigene Stimmung, Energie und persönliche Bedürfnisse bewusster wahrzunehmen, ohne daraus eine weitere Verpflichtung zu machen?"
+          "Wie kann ein digitales Journal Menschen dabei unterstützen, ihre eigenen Bedürfnisse besser zu erkennen und passende Möglichkeiten der Erholung für sich zu entdecken?"
+        ],
+        [
+          "Von der Idee zur Weiterentwicklung",
+          "Der ursprüngliche Fokus von Mindful Journal lag darauf, die eigene Stimmung und Energie durch einen kurzen Check-in wahrzunehmen und Gedanken im Journal festzuhalten.\n\nIn einem Yoga-Kurs habe ich die sieben Arten der Erholung kennengelernt. Ich fand es besonders interessant, dass Erholung auch aktiv stattfinden kann. Manche Menschen können zum Beispiel bei einem Spaziergang oder beim Sport gut abschalten.\n\nDas hat mich auf die Idee gebracht, das Journal um verschiedene Möglichkeiten der Erholung zu ergänzen. Nutzer können dadurch nicht nur festhalten, wie es ihnen geht, sondern auch Anregungen für ihren Alltag entdecken."
+        ],
+        [
+          "Blick auf andere Angebote",
+          "Bei der Weiterentwicklung habe ich mir sieben Angebote aus den Bereichen Journaling, Wohlbefinden und Erholung anhand öffentlich verfügbarer Informationen angeschaut. Viele dieser Angebote arbeiten bereits mit kurzen Check-ins oder Reflexionsfragen. Auch Ansätze zum Thema Erholung gibt es bereits.\n\nMich interessiert deshalb vor allem, wie sich ein Journal und konkrete Anregungen zur Erholung sinnvoll miteinander verbinden lassen. Ob diese Verbindung für Nutzer hilfreich ist, wäre für mich eine interessante Frage für erstes Feedback."
         ],
         [
           "Was ich priorisiert habe",
           [
-            "Kurze Check-ins zu Stimmung und Energie",
-            "Persönliche Journaleinträge und Reflexion",
-            "Eine einminütige Achtsamkeitspause",
-            "Eine übersichtliche Darstellung des Wohlbefindens im Zeitverlauf"
+            "Einen kurzen Check-in zu Stimmung, Energie und Bedürfnissen.",
+            "Sieben Arten der Erholung mit Reflexionsfragen und konkreten Ideen für den Alltag.",
+            "Ein Journal für eigene Gedanken und freiwillige Reflexionen zu weiteren Themen.",
+            "Die Möglichkeit, sich eine kleine Pause von einer, zwei oder drei Minuten zu nehmen – auf Wunsch mit Signalton.",
+            "Einen Rückblick auf die eigenen Einträge und festgehaltenen Bedürfnisse der letzten 7 oder 30 Tage."
           ]
         ],
         [
           "Produktentscheidungen",
-          "Mir war wichtig, einen ruhigen Ort zu schaffen, an dem Menschen selbst entscheiden können, wann und wie sie die Anwendung nutzen möchten.\n\nAuf Punktesysteme, tägliche Ziele und Erfolgsserien habe ich deshalb bewusst verzichtet. Auch Tage ohne Eintrag sollen sich nicht wie ein Misserfolg anfühlen.\n\nDrei unterschiedliche Datenzustände zeigen, wie sich die Anwendung vom ersten Check-in über einzelne Einträge bis zu einer längerfristigen Übersicht entwickelt."
+          "Mir war wichtig, dass der Einstieg in die Anwendung auch nach der Weiterentwicklung einfach bleibt. Deshalb habe ich die sieben Erholungsformen nicht in den Check-in integriert, sondern einen eigenen Bereich dafür geschaffen. So können Nutzer selbst entscheiden, ob sie gerade etwas im Journal festhalten oder sich näher mit dem Thema Erholung beschäftigen möchten.\n\nBewegung habe ich als weitere Antwortmöglichkeit im Check-in ergänzt. Wer eine Frage nicht beantworten möchte, kann sie überspringen.\n\nAuf Punktesysteme, tägliche Ziele und Erfolgsserien habe ich bewusst verzichtet. Auch im Rückblick geht es nicht darum, gute oder schlechte Tage zu bewerten, sondern die eigenen Einträge noch einmal anzusehen und sich damit auseinanderzusetzen."
         ],
         [
           "Was ich weiterentwickelt habe",
-          "Bei der Gestaltung habe ich darauf geachtet, eine angenehme, zurückhaltende Farbwelt mit guter Lesbarkeit zu verbinden.\n\nWährend der Prototypentwicklung habe ich Schriftstärken, Farbkontraste und die visuelle Hierarchie überarbeitet. Außerdem habe ich die unterschiedlichen Ansichten klarer voneinander abgegrenzt, um die Orientierung zu erleichtern."
+          "Beim wiederholten Testen des interaktiven Prototyps habe ich besonders auf die Navigation und die Bedienung auf dem Smartphone geachtet. So habe ich die Zurück-Navigation angepasst und die Möglichkeit ergänzt, Journaleinträge direkt in der Übersicht per Wischgeste zu löschen. Auch ohne Wischgeste können Einträge gelöscht werden.\n\nBei der kleinen Pause habe ich mich gefragt, ob eine Minute für jeden Nutzer passend ist. Deshalb stehen nun drei Zeitfenster zur Auswahl. Ein optionaler Ton und eine sichtbare Rückmeldung zeigen an, wann die Pause vorbei ist. Den Signalton und die Wischgeste habe ich auf meinem iPhone ausprobiert.\n\nAuch die Texte, Farbkontraste und das Design habe ich schrittweise überarbeitet. Mir war wichtig, dass die Anwendung ruhig wirkt, ohne dabei an Übersichtlichkeit und Lesbarkeit zu verlieren."
         ],
         [
           "Nächste Schritte",
           {
-            "lead": "In weiteren Nutzertests würde ich gerne herausfinden, ob Menschen:",
+            "lead": "Wenn sich die Gelegenheit ergibt, würde ich die Anwendung gerne mit ein bis drei Personen ausprobieren. Mich interessiert dabei vor allem, ob sie:",
             "items": [
-              "Einen ersten Check-in intuitiv durchführen können.",
-              "Die Anwendung als angenehm und unkompliziert empfinden.",
-              "Die Übersicht als hilfreich für ihre Selbstreflexion wahrnehmen.",
-              "Das Journal nutzen können, ohne zusätzlichen Druck zu empfinden."
+              "Sich ohne zusätzliche Erklärung in der Anwendung zurechtfinden.",
+              "Die Anregungen zur Erholung verstehen und passende Ideen für ihren Alltag finden.",
+              "Im Rückblick nachvollziehen können, welche Bedürfnisse sie bereits festgehalten haben.",
+              "Die Anwendung als hilfreich und nicht als zusätzliche Aufgabe im Alltag empfinden."
             ],
-            "after": "Vor einem realen Produktstart wären insbesondere der Schutz persönlicher Informationen und ein datensparsamer Umgang mit sensiblen Einträgen wichtig."
+            "after": "Mindful Journal ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für eine Nutzung mit echten persönlichen Daten wären unter anderem umfangreichere Nutzertests, Datenschutz, sichere Speicherung, weitere Barrierefreiheitstests und eine fachliche Prüfung der Inhalte wichtig."
           }
         ],
         [
+          "Mein Beitrag",
+          "Eigenständige Produktidee, explorative Marktanalyse, Problemdefinition, Produktkonzeption, Priorisierung, UX/UI und iterative Weiterentwicklung eines KI-gestützt umgesetzten Prototyps."
+        ],
+        [
           "Zum Prototyp",
-          "Anhand fiktiver Journaleinträge lassen sich unterschiedliche Nutzungsszenarien ausprobieren. Änderungen bleiben während der aktuellen Sitzung erhalten und werden beim Szenariowechsel zurückgesetzt."
+          "Die interaktive Demo ermöglicht es, sechs unterschiedliche Nutzungszustände anhand fiktiver Daten auszuprobieren. Änderungen gehen beim Neuladen oder beim Wechsel des Szenarios verloren. Bisher erfolgten eigene Prototypentests und automatisierte Funktionstests, darunter Prüfungen von 55 erzeugten Ansichten und Datenzuständen. Externe Nutzerinterviews und eine vollständige Barrierefreiheitsprüfung habe ich bisher nicht durchgeführt.\n\nDie sieben Erholungsformen orientieren sich am Modell von Saundra Dalton-Smith. Die Inhalte dienen der Selbstreflexion und ersetzen keine individuelle medizinische Beratung. Der Prototyp ist nicht für sensible persönliche Daten vorgesehen."
         ]
       ]
     }
@@ -584,6 +610,14 @@ export default function Portfolio() {
                   <div className="health-comparison">
                     <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
                     <figure><img src="/projects/health-in-minutes-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit praktischen Impulsen':'Illustrated cover of the second version with practical ideas'} width={1341} height={1173} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Wissen & Umsetzung':'Knowledge & action'}</figcaption></figure>
+                  </div>
+                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
+                </>}
+
+                {activeCase==='journal' && i===3 && <>
+                  <div className="health-comparison">
+                    <figure><img src="/projects/mindful-journal-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version mit Check-in und Verlauf':'Illustrated cover of the first version with check-in and overview'} width={1344} height={1170} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Check-in & Reflexion':'Check-in & reflection'}</figcaption></figure>
+                    <figure><img src="/projects/mindful-journal-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit Erholungsformen und Bedürfnisrückblick':'Illustrated cover of the second version with rest types and a needs review'} width={1344} height={1170} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Bedürfnisse & Erholung':'Needs & recovery'}</figcaption></figure>
                   </div>
                   <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
                 </>}
