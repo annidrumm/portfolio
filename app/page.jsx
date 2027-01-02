@@ -160,7 +160,7 @@ const caseStudies = {
         ],
         [
           "What I refined",
-          "Through repeated testing of the interactive prototype, I refined navigation, course completion, recommendations and different usage states.\n\nIt was particularly important to me that users could decide for themselves whether they wanted to learn something, discover a small activity or take a break.\n\nI also refined the visual design step by step, with the aim of creating a calm, trustworthy and easy-to-understand interface."
+          "Through repeated testing of the interactive prototype, I refined navigation, course completion, recommendations and different usage states.\n\nIt was particularly important to me that users could decide for themselves whether they wanted to learn something, discover a small activity or take a break.\n\nI also refined the visual design step by step, with the aim of creating a calm, trustworthy and easy-to-understand interface.\n\nTo make test feedback easier to trace, I added a discreet version indicator. Test builds provide the branch and build identifier, which can be viewed and copied without having to leave the current screen. This makes it easier to document tests without overloading the interface with technical information."
         ],
         [
           "Next steps",
@@ -221,7 +221,7 @@ const caseStudies = {
         ],
         [
           "Was ich weiterentwickelt habe",
-          "Durch wiederholtes Testen des interaktiven Prototyps habe ich die Navigation, den Kursabschluss, die Empfehlungen und verschiedene Nutzungszustände weiterentwickelt.\n\nBesonders wichtig war mir, dass Nutzer jederzeit selbst entscheiden können, ob sie gerade etwas lernen, eine kleine Aktivität entdecken oder eine Pause machen möchten.\n\nAuch die visuelle Gestaltung wurde schrittweise weiterentwickelt. Das Ziel war eine ruhige, vertrauensvolle und gut verständliche Benutzeroberfläche."
+          "Durch wiederholtes Testen des interaktiven Prototyps habe ich die Navigation, den Kursabschluss, die Empfehlungen und verschiedene Nutzungszustände weiterentwickelt.\n\nBesonders wichtig war mir, dass Nutzer jederzeit selbst entscheiden können, ob sie gerade etwas lernen, eine kleine Aktivität entdecken oder eine Pause machen möchten.\n\nAuch die visuelle Gestaltung wurde schrittweise weiterentwickelt. Das Ziel war eine ruhige, vertrauensvolle und gut verständliche Benutzeroberfläche.\n\nDamit sich Rückmeldungen aus Tests einem konkreten Entwicklungsstand zuordnen lassen, habe ich eine dezente Versionsanzeige ergänzt. In Testversionen können Branch und Build direkt abgerufen und kopiert werden, ohne die aktuelle Ansicht verlassen zu müssen. So kann ich Tests effizient dokumentieren, ohne die Benutzeroberfläche mit technischen Informationen zu überladen."
         ],
         [
           "Nächste Schritte",
@@ -288,7 +288,7 @@ const caseStudies = {
         ],
         [
           "What I refined",
-          "While testing the interactive prototype repeatedly, I paid particular attention to navigation and ease of use on mobile. I refined the back navigation and added the option to delete a journal entry directly from the overview with a swipe. Entries can also be deleted without swiping.\n\nI wondered whether a one-minute break was right for everyone, so I added three duration options. An optional sound and visible feedback indicate when the break has ended. I tested the sound and swipe gesture on my iPhone.\n\nI also refined the wording, colour contrast and visual design step by step. I wanted the app to feel calm while remaining clear and easy to read."
+          "While testing the interactive prototype repeatedly, I paid particular attention to navigation and ease of use on mobile. I refined the back navigation and added the option to delete a journal entry directly from the overview with a swipe. Entries can also be deleted without swiping.\n\nI wondered whether a one-minute break was right for everyone, so I added three duration options. An optional sound and visible feedback indicate when the break has ended. I tested the sound and swipe gesture on my iPhone.\n\nI also refined the wording, colour contrast and visual design step by step. I wanted the app to feel calm while remaining clear and easy to read.\n\nDuring mobile testing, I also wanted feedback to be traceable to a specific build. I placed the version indicator below the navigation, independently of the page content. Testers can open and copy the branch and build information when needed, while the journal itself remains the focus."
         ],
         [
           "Next steps",
@@ -353,7 +353,7 @@ const caseStudies = {
         ],
         [
           "Was ich weiterentwickelt habe",
-          "Beim wiederholten Testen des interaktiven Prototyps habe ich besonders auf die Navigation und die Bedienung auf dem Smartphone geachtet. So habe ich die Zurück-Navigation angepasst und die Möglichkeit ergänzt, Journaleinträge direkt in der Übersicht per Wischgeste zu löschen. Auch ohne Wischgeste können Einträge gelöscht werden.\n\nBei der kleinen Pause habe ich mich gefragt, ob eine Minute für jeden Nutzer passend ist. Deshalb stehen nun drei Zeitfenster zur Auswahl. Ein optionaler Ton und eine sichtbare Rückmeldung zeigen an, wann die Pause vorbei ist. Den Signalton und die Wischgeste habe ich auf meinem iPhone ausprobiert.\n\nAuch die Texte, Farbkontraste und das Design habe ich schrittweise überarbeitet. Mir war wichtig, dass die Anwendung ruhig wirkt, ohne dabei an Übersichtlichkeit und Lesbarkeit zu verlieren."
+          "Beim wiederholten Testen des interaktiven Prototyps habe ich besonders auf die Navigation und die Bedienung auf dem Smartphone geachtet. So habe ich die Zurück-Navigation angepasst und die Möglichkeit ergänzt, Journaleinträge direkt in der Übersicht per Wischgeste zu löschen. Auch ohne Wischgeste können Einträge gelöscht werden.\n\nBei der kleinen Pause habe ich mich gefragt, ob eine Minute für jeden Nutzer passend ist. Deshalb stehen nun drei Zeitfenster zur Auswahl. Ein optionaler Ton und eine sichtbare Rückmeldung zeigen an, wann die Pause vorbei ist. Den Signalton und die Wischgeste habe ich auf meinem iPhone ausprobiert.\n\nAuch die Texte, Farbkontraste und das Design habe ich schrittweise überarbeitet. Mir war wichtig, dass die Anwendung ruhig wirkt, ohne dabei an Übersichtlichkeit und Lesbarkeit zu verlieren.\n\nBei den Tests auf dem Smartphone war mir außerdem wichtig, Rückmeldungen einem konkreten Entwicklungsstand zuordnen zu können. Deshalb habe ich die Versionsanzeige unterhalb der Navigation platziert. In Testversionen lassen sich Branch und Build bei Bedarf einsehen und kopieren. Damit bleiben die technischen Informationen für die Qualitätssicherung leicht erreichbar, ohne die eigentliche Nutzung des Journals zu stören."
         ],
         [
           "Nächste Schritte",
