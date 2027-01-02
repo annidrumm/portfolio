@@ -72,18 +72,19 @@ const projects = [
       "de": "Minimalistisches Recipe-Search-Cover mit drei illustrierten Rezeptkarten, Zubereitungszeiten und Zutatenansicht"
     },
     "type": {
-      "en": "Personal development project",
-      "de": "Eigenes Entwicklungsprojekt"
+      "en": "Product Discovery · Personal project",
+      "de": "Product Discovery · Persönliches Projekt"
     },
     "description": {
-      "de": "Eine responsive Webanwendung zur Rezeptsuche. Bei der Entwicklung lag mein Fokus darauf, externe Rezeptdaten übersichtlich und nutzerfreundlich aufzubereiten.",
-      "en": "A responsive web application for finding recipes. My focus was on presenting external recipe data in a clear, user-friendly way."
+      "de": "Wie finden Menschen möglichst unkompliziert ein passendes Rezept? Aus meiner ursprünglichen Rezeptsuche entstand die Frage, ob ein spielerischer Ansatz wirklich einen Mehrwert gegenüber der direkten Suche bietet.",
+      "en": "How can people find a suitable recipe with as little effort as possible? My original recipe search led me to explore whether a more playful approach really adds value over direct search."
     },
     "stack": [
-      "Frontend Development",
+      "Product Discovery",
+      "Prioritisation",
+      "UX/UI",
       "React",
-      "REST API",
-      "Responsive Design"
+      "REST API"
     ],
     "url": "https://daily-recipe-search.vercel.app/",
     "repo": "https://github.com/annidrumm/recipe-api",
@@ -99,15 +100,16 @@ const projects = [
       "de": "Illustriertes Influencer-Finder-Cover mit Start- und Creator-Suchansicht vor violettem Hintergrund"
     },
     "type": {
-      "en": "Final project in software development · 2020",
-      "de": "Abschlussprojekt Softwareentwicklung · 2020"
+      "en": "Product Concept & UX/UI",
+      "de": "Produktkonzept & UX/UI"
     },
     "description": {
-      "de": "Eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Das Projekt entstand während meiner Weiterbildung zur Softwareentwicklerin – von der ersten Produktidee über das Design bis zur technischen Umsetzung. Später habe ich es weiterentwickelt.",
-      "en": "A mobile-first application that helps brands discover relevant creators. I developed it during my software development training, from the initial product idea through design to implementation, and refined it later on."
+      "de": "Wie können Marken passende Creator finden und eine Auswahl für später zusammenstellen? Influencer Finder verbindet die Suche mit Filtern, Favoriten und einer eigenen Profilansicht.",
+      "en": "How can brands find relevant creators and keep a shortlist for later? Influencer Finder combines search with filters, favourites and a personal profile."
     },
     "stack": [
       "Product Concept",
+      "Product Management",
       "Frontend Development",
       "Mobile First",
       "UX/UI",
@@ -123,6 +125,8 @@ const projects = [
 ];
 
 const caseStudies = {
+"recipe":{"de":{"title":"Recipe Search","intro":"Schnell ein passendes Rezept finden – oder sich inspirieren lassen?","status":"Interaktiver Prototyp 1.1 · Discovery-Konzept","sections":[["Ausgangspunkt","Recipe Search entstand 2020 als kleines Frontend-Projekt, mit dem ich mich mit der Nutzung einer externen API in React beschäftigt habe. 2026 habe ich die Anwendung KI-gestützt weiterentwickelt, die Rezeptdatenquelle gewechselt und das Design überarbeitet. Die ursprüngliche Idee blieb dabei erhalten."],["Was ich herausfinden wollte","Bei der Weiterentwicklung habe ich mir die Frage gestellt, ob Menschen nicht nur gezielt nach Rezepten suchen, sondern sich auch von passenden Vorschlägen inspirieren lassen möchten."],["Eine alternative Idee","In einem ersten visuellen Entwurf können Nutzer ihre Vorlieben festlegen, passende Rezepte einzeln durchstöbern und interessante Ideen per Wischgeste oder Button speichern. Gespeicherte Rezepte sind in einer Sammlung verfügbar und können bei Bedarf wieder in den Rezeptstapel zurückgelegt werden."],["Meine Produktentscheidung","Je länger ich mich mit der Idee beschäftigt habe, desto mehr habe ich mich gefragt, welchen Mehrwert sie im Vergleich zur bestehenden Suche bietet. Wer bereits weiß, wonach er sucht, kommt mit einem einzigen Suchfeld direkt zu mehreren Rezepten. Eine Vorauswahl und das Durchblättern einzelner Karten würden diesen Weg verlängern.\n\nDeshalb habe ich mich vorerst bewusst gegen die Umsetzung entschieden. Für Menschen, die noch nicht wissen, was sie kochen möchten, könnte der Ansatz trotzdem interessant sein. Ich würde ihn zunächst als optionale Ergänzung zur Suche betrachten, nicht als Ersatz."],["Nächste Schritte","Falls ich die Idee weiterverfolge, würde ich zunächst mit ein bis drei Personen ausprobieren, in welchen Situationen sie lieber suchen oder stöbern. Entscheidend wäre für mich, ob sie schneller oder einfacher ein Rezept finden, das sie tatsächlich kochen möchten. Bei einer Weiterentwicklung mit echten Nutzungsdaten ließe sich das zusätzlich anhand der Suchwege und der Zeit bis zur Rezeptauswahl untersuchen."],["Mein Beitrag","Eigenständige Entwicklung, Produktreflexion, UX/UI-Konzept und Priorisierung einer möglichen Weiterentwicklung."],["Zum Prototyp","Die Live-Demo zeigt die bestehende Rezeptsuche in Version 1.1. Der Discovery-Entwurf ist eine visuelle Konzeptstudie und wurde nicht implementiert oder mit Nutzern validiert. Die Beispieldaten von DummyJSON sind nicht als verlässliche Grundlage für Allergiefilter ausgelegt."]]},"en":{"title":"Recipe Search","intro":"Find a suitable recipe quickly – or discover something new?","status":"Interactive prototype 1.1 · Discovery concept","sections":[["Starting point","Recipe Search began in 2020 as a small frontend project to explore working with an external API in React. In 2026, I revisited the application with AI support, changed the recipe data source and refined the design while keeping the original idea."],["What I wanted to find out","As I thought about developing the product further, I began to wonder whether people might want to discover new ideas as well as search for specific recipes."],["An alternative idea","In an initial visual concept, users can set preferences, browse matching recipes one at a time and save interesting ideas with a swipe or a button. Saved recipes are available in a collection and can be returned to the card stack if needed."],["My product decision","The more I explored this idea, the more I questioned what it added to the existing search. When people already know what they are looking for, one search field leads directly to several recipes. Setting preferences and browsing individual cards would make that journey longer.\n\nI therefore decided not to implement the concept for now. It could still be useful for people who are unsure what to cook. I would consider it an optional addition to search rather than a replacement."],["Next steps","If I explored the idea further, I would first try it with one to three people to understand when they prefer searching or browsing. I would be interested in whether they find a recipe they actually want to cook more quickly or easily. With real usage data, I could also examine search journeys and time to recipe selection."],["My contribution","Independent development, product reflection, UX/UI concept and prioritisation of a possible next iteration."],["About the prototype","The live demo shows the existing recipe search in version 1.1. The discovery concept is a visual exploration; it has not been implemented or validated with users. DummyJSON sample data is not designed to support reliable allergy filtering."]]}},"influencer":{"de":{"title":"Influencer Finder","intro":"Von der Suche zur eigenen Creator-Auswahl.","status":"Interaktiver Prototyp 1.1","sections":[["Ausgangspunkt","Influencer Finder entstand 2020 als mein Abschlussprojekt während meiner Weiterbildung zur Softwareentwicklerin bei neuefische. Schon damals interessierte mich nicht nur die technische Umsetzung, sondern auch, wie eine digitale Anwendung aufgebaut sein muss, damit Menschen sie gut nutzen können."],["Die Produktidee","Ich wollte Marken dabei unterstützen, passende Creator zu finden. Statt einzelne Profile immer wieder neu suchen zu müssen, können sie ihre Suche eingrenzen und interessante Profile in einer Favoritenliste sammeln."],["Von der Idee zur Weiterentwicklung","Ich habe das Projekt von der ersten Idee über das Design bis zur Frontend-Entwicklung selbst umgesetzt. 2026 habe ich es KI-gestützt erneut aufgegriffen und Benutzeroberfläche, Bedienbarkeit und Performance überarbeitet, ohne das ursprüngliche Konzept zu verändern.\n\nSuch- und Filtereinstellungen bleiben beim Zurückkehren zur Ergebnisliste erhalten. Favoriten und das eigene Profil werden lokal gespeichert."],["Mein Beitrag","Eigenständige Produktidee, UX/UI-Design, Frontend-Entwicklung und spätere iterative Weiterentwicklung."],["Zum Prototyp","Version 1.1 demonstriert die Suche, Favoriten und Profilverwaltung anhand fiktiver Creator-Daten. Es handelt sich nicht um eine produktive Vermittlungsplattform."]]},"en":{"title":"Influencer Finder","intro":"From discovery to your own creator shortlist.","status":"Interactive prototype 1.1","sections":[["Starting point","Influencer Finder began in 2020 as my final project during my software development training at neuefische. Even then, I was interested not only in implementation, but also in how digital applications can be designed to work well for people."],["The product idea","I wanted to help brands find relevant creators. Instead of repeatedly looking for individual profiles, they can narrow their search and keep interesting profiles in a shortlist."],["From idea to iteration","I developed the project myself from the initial idea through design and frontend implementation. In 2026, I revisited it with AI support and refined the interface, usability and performance while preserving the original concept.\n\nSearch and filter settings are preserved when returning to the results. Favourites and the personal profile are stored locally."],["My contribution","Independent product idea, UX/UI design, frontend development and later iterative refinement."],["About the prototype","Version 1.1 demonstrates search, favourites and profile management using fictional creator data. It is not a live creator marketplace."]]}},
+
   "health": {
     "en": {
       "title": "Health in Minutes",
@@ -393,7 +397,7 @@ const copy = {
     "aboutLink": "A little about me",
     "location": "Hamburg, Germany",
     "projectsLabel": "Selected work",
-    "projectsLead": "My own product ideas, developed from the initial concept to a digital prototype.",
+    "projectsLead": "My own product ideas and projects that I continue to develop, from the first concept to the prototype and the decisions along the way.",
     "caseLabel": "Case study",
     "closeCase": "Close case study",
     "caseType": "Personal product concept",
@@ -431,7 +435,7 @@ const copy = {
     "aboutLink": "Ein bisschen über mich",
     "location": "Hamburg, Deutschland",
     "projectsLabel": "Ausgewählte Projekte",
-    "projectsLead": "Eigene Produktideen, die ich vom ersten Gedanken bis zum digitalen Prototyp weiterentwickle.",
+    "projectsLead": "Eigene Produktideen und Projekte, die ich weiterdenke – vom ersten Konzept bis zum Prototyp und den Entscheidungen auf dem Weg dorthin.",
     "caseLabel": "Case Study",
     "closeCase": "Case Study schließen",
     "caseType": "Persönliches Produktkonzept",
@@ -476,6 +480,44 @@ function CaseBody({body}) {
     <Paragraphs text={body.after} />
   </>;
   return <Paragraphs text={body} />;
+}
+
+
+function RecipeConcept({lang}) {
+  const de=lang==='de';
+  const caprese='https://cdn.dummyjson.com/recipe-images/9.webp';
+  const pizza='https://cdn.dummyjson.com/recipe-images/1.webp';
+  const icons={discover:'▤',saved:'♥',preferences:'☷'};
+  function Nav({active}) {return <div className="rc-nav">{['discover','saved','preferences'].map(key=><span className={key===active?'rc-active':''} key={key}><b aria-hidden="true">{icons[key]}</b>{key==='discover'?'Discover':key==='saved'?'Saved':'Preferences'}</span>)}</div>}
+  function Phone({active,children}) {return <div className="rc-phone" lang="en"><div className="rc-brand"><span className="rc-leaf" aria-hidden="true"/>Recipe Search</div><div className="rc-body">{children}</div><Nav active={active}/></div>}
+  return <figure className="recipe-concept">
+    <div className="rc-board">
+      <div className="rc-step"><Phone active="preferences">
+        <h4>What do you like?</h4><p>Make discovery fit your preferences.</p>
+        <div className="rc-label">Diet preferences</div><div className="rc-chips"><span>Any</span><span className="rc-selected">✓ Vegetarian</span><span>Vegan</span></div>
+        <div className="rc-label">Ingredients to avoid</div><div className="rc-field">None selected <span>⌄</span></div>
+        <div className="rc-label">Time available</div><div className="rc-chips"><span>Any</span><span className="rc-selected">Up to 45 min</span></div>
+        <div className="rc-bottom"><div className="rc-primary">Show recipes →</div><div className="rc-muted">Skip for now</div></div>
+      </Phone><figcaption>{de?'1. Vorlieben festlegen':'1. Set preferences'}</figcaption></div>
+      <div className="rc-step"><Phone active="discover">
+        <h4>Discover</h4><p>Find something you feel like cooking.</p>
+        <div className="rc-card-stack"><div className="rc-card"><img src={caprese} alt="Caprese salad with tomato, mozzarella and basil" loading="lazy"/><div><h5>Caprese Salad</h5><p>10 min · Easy</p><span className="rc-link">View ingredients →</span></div></div></div>
+        <div className="rc-actions"><span><b>×</b>Skip</span><span className="rc-save"><b>♡</b>Save</span></div>
+        <div className="rc-muted">Swipe left or right, or use the buttons.</div>
+      </Phone><figcaption>{de?'2. Rezepte entdecken':'2. Discover recipes'}</figcaption></div>
+      <div className="rc-step"><Phone active="saved">
+        <h4>Saved recipes</h4><p>2 recipes for later.</p>
+        <div className="rc-saved"><img src={caprese} alt="Caprese salad" loading="lazy"/><div><h5>Caprese Salad</h5><p>10 min · Easy</p></div><b className="rc-heart" aria-label="Saved">♥</b></div>
+        <div className="rc-saved"><img src={pizza} alt="Classic Margherita pizza" loading="lazy"/><div><h5>Classic Margherita Pizza</h5><p>35 min · Easy</p></div><b className="rc-heart" aria-label="Saved">♥</b></div>
+        <p className="rc-return">Remove a saved recipe to return it to Discover.</p>
+      </Phone><figcaption>{de?'3. Favoriten sammeln':'3. Collect favourites'}</figcaption></div>
+    </div>
+    <figcaption className="comparison-note">{de?'Statischer UI-Entwurf, kein interaktiver Prototyp. Rezeptbilder: DummyJSON.':'Static UI concept, not an interactive prototype. Recipe photos: DummyJSON.'}</figcaption>
+    <style>{`
+.recipe-concept{margin:18px 0 0}.rc-board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding:12px;background:#e6e9df;border-radius:14px}.rc-step{min-width:0;display:flex;flex-direction:column;align-items:center;gap:8px}.rc-step>figcaption{font-size:13px;font-weight:650;text-align:center;color:#284a39;line-height:1.35}.rc-phone{width:100%;max-width:290px;min-height:426px;display:flex;flex-direction:column;box-sizing:border-box;background:#f8f7f2;border:4px solid #263c31;border-radius:22px;overflow:hidden;color:#20392e;box-shadow:0 6px 12px #24372d15;font-family:Arial,sans-serif}.rc-brand{display:flex;align-items:center;gap:6px;padding:13px 10px 10px;border-bottom:1px solid #dedfd5;font-family:Georgia,serif;font-weight:bold;font-size:15px;white-space:nowrap}.rc-leaf{height:16px;width:9px;background:#266a49;border-radius:90% 0 90% 0;transform:rotate(22deg);flex-shrink:0}.rc-body{padding:10px;display:flex;flex-direction:column;gap:8px;flex:1;min-width:0}.rc-body h4{font-family:Georgia,serif;font-size:21px;line-height:1.13;color:#20392e;margin:0;letter-spacing:-.03em}.rc-body p{font-size:11px;line-height:1.35;margin:0;color:#465b50}.rc-body h5{font-family:Georgia,serif;font-size:15px;line-height:1.15;letter-spacing:-.02em;color:#20392e;margin:0 0 4px;overflow-wrap:anywhere}.rc-label{font-size:11px;font-weight:700;margin-top:3px}.rc-chips{display:flex;gap:4px;flex-wrap:wrap}.rc-chips span,.rc-field{font-size:10px;line-height:1.25;border:1px solid #aeb9a8;border-radius:5px;padding:6px;background:#fff}.rc-chips .rc-selected{background:#236747;border-color:#236747;color:white;font-weight:600}.rc-field{display:flex;justify-content:space-between;font-size:11px}.rc-bottom{margin-top:auto;display:grid;gap:6px}.rc-primary{background:#236747;color:white;text-align:center;padding:10px 4px;border-radius:6px;font-size:12px;font-weight:bold}.rc-muted{text-align:center;font-size:10px;line-height:1.3;color:#465b50}.rc-card-stack{position:relative;padding:0 4px 5px;margin:2px 0 0}.rc-card-stack:before{content:'';position:absolute;inset:5px 0 0;background:#d7e2d3;border:1px solid #aabbaa;transform:rotate(2deg);border-radius:11px}.rc-card{position:relative;border:1px solid #bac9b9;border-radius:10px;background:white;overflow:hidden}.rc-card img{display:block;width:100%;height:124px;object-fit:cover}.rc-card>div{padding:8px}.rc-link{display:block;margin-top:8px;font-size:11px;font-weight:700;color:#205d40}.rc-actions{display:flex;justify-content:center;gap:16px;margin-top:2px}.rc-actions>span{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;font-weight:600}.rc-actions b{width:34px;height:34px;display:grid;place-items:center;border:1px solid #96a798;background:#fff;border-radius:50%;font-size:24px;line-height:1}.rc-actions .rc-save b{background:#236747;color:white;border-color:#236747}.rc-saved{display:flex;align-items:center;gap:6px;border:1px solid #c5d0c0;border-radius:8px;padding:6px;background:#fff;min-width:0}.rc-saved img{width:43px;height:54px;border-radius:5px;object-fit:cover;flex-shrink:0}.rc-saved>div{min-width:0;flex:1}.rc-saved h5{font-size:12px}.rc-saved p{font-size:10px}.rc-heart{font-size:19px;color:#236747;flex:none;line-height:1}.rc-return{padding:6px 0}.rc-nav{display:flex;justify-content:space-around;align-items:center;border-top:1px solid #d5dad0;padding:7px 3px;background:#f1f3eb;gap:2px}.rc-nav>span{display:flex;flex-direction:column;align-items:center;font-size:9px;color:#465b50;gap:2px;white-space:nowrap}.rc-nav b{font-size:16px;line-height:1.1}.rc-nav .rc-active{font-weight:bold;color:#205d40}.rc-nav .rc-active:after{content:'';width:14px;height:2px;background:#205d40}.case-dialog:is(.recipe) :is(.case-header,.case-toolbar){background:#e2eadc}.case-dialog.influencer :is(.case-header,.case-toolbar){background:#ece8f7}
+@media(max-width:680px){.rc-board{grid-template-columns:1fr;padding:14px;gap:20px}.rc-phone{min-height:455px;max-width:290px}.rc-body{padding:14px;gap:11px}.rc-body h4{font-size:24px}.rc-body p{font-size:13px}.rc-label,.rc-chips span,.rc-field,.rc-primary,.rc-link{font-size:12px}.rc-brand{font-size:19px;padding:14px}.rc-card img{height:150px}.rc-saved img{width:56px;height:60px}.rc-saved h5{font-size:15px}.rc-saved p{font-size:11px}.rc-nav>span{font-size:11px}.rc-muted{font-size:11px}.rc-step>figcaption{font-size:14px}}
+`}</style>
+  </figure>;
 }
 
 export default function Portfolio() {
@@ -588,9 +630,7 @@ export default function Portfolio() {
             <h2>{t.projectsLabel}<span>.</span></h2>
             <p>{t.projectsLead}</p>
           </div>
-          <div className="projects">{renderProjects(projects.slice(0,2))}</div>
-          <h2 className="earlier-heading">{t.earlier}.</h2>
-          <div className="projects earlier-projects">{renderProjects(projects.slice(2))}</div>
+          <div className="projects">{renderProjects(projects)}</div>
         </section>
 
         <dialog ref={caseDialog} className={'case-dialog '+(activeCase||'')} aria-labelledby="case-study-title" onClose={closeCase} onClick={e=>{if(e.target===e.currentTarget)caseDialog.current?.close();}}>
@@ -606,12 +646,13 @@ export default function Portfolio() {
               </div>
               {activeStudy && <div className="case-content">
               <dl className="case-overview" aria-label={lang==='de'?'Projektübersicht':'Project overview'}>
-                <div><dt>{lang==='de'?'Status':'Status'}</dt><dd>{lang==='de'?'Interaktiver Prototyp 2.0':'Interactive prototype 2.0'}</dd></div>
+                <div><dt>{lang==='de'?'Status':'Status'}</dt><dd>{activeStudy.status || (lang==='de'?'Interaktiver Prototyp 2.0':'Interactive prototype 2.0')}</dd></div>
                 {caseContribution && <div><dt>{caseContribution[0]}</dt><dd>{caseContribution[1]}</dd></div>}
               </dl>
               {activeStudy.sections.map(([heading,body],i)=>heading===caseContribution?.[0]?null:<section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
                 <h3>{heading}</h3>
                 <CaseBody body={body} />
+                {activeCase==='recipe' && i===2 && <RecipeConcept lang={lang} />}
                 {activeCase==='health' && i===3 && <>
                   <div className="health-comparison">
                     <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
@@ -636,10 +677,10 @@ export default function Portfolio() {
                   </div>
                 </>}
 
-                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
+                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{(activeCase==='recipe'?['React','REST API','CSS']:activeCase==='influencer'?['React','Styled Components','Local Storage']:['HTML','CSS','JavaScript']).map(tech=><li key={tech}>{tech}</li>)}</ul>}
               </section>)}
               <div className="case-actions">
-                <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}</External>
+                <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}{['recipe','influencer'].includes(activeCase)?' 1.1':''}</External>
                 <External className="button secondary" href={projects.find(p=>p.style===activeCase).repo}>{t.code}</External>
               </div>
               </div>}
