@@ -619,7 +619,7 @@ export default function Portfolio() {
                   </div>
                   <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots. Die Version 1.0 ist als historischer Prototyp erhalten; lediglich die Versionsanzeige wurde nachträglich ergänzt.':'Illustrative project covers, not screenshots. Version 1.0 is preserved as an archived prototype; only the version indicator was added afterwards.'}</p>
                   <div className="case-actions" role="group" aria-label={lang==='de'?'Prototypen vergleichen':'Compare prototypes'}>
-                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1.0.html':'/archive/mindful-journal-1.0.html'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
+                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1-0/':'/archive/mindful-journal-1-0/'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
                     <External className="button primary" href={projects.find(p=>p.style===activeCase).url} label={lang==='de'?'Live-Demo 2.0 (öffnet sich in einem neuen Tab)':'Live demo 2.0 (opens in a new tab)'}>{lang==='de'?'Live-Demo 2.0':'Live demo 2.0'}</External>
                   </div>
                 </>}
@@ -631,7 +631,7 @@ export default function Portfolio() {
                   </div>
                   <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots. Die Version 1.0 ist als historischer Prototyp erhalten; lediglich die Versionsanzeige wurde nachträglich ergänzt.':'Illustrative project covers, not screenshots. Version 1.0 is preserved as an archived prototype; only the version indicator was added afterwards.'}</p>
                   <div className="case-actions" role="group" aria-label={lang==='de'?'Prototypen vergleichen':'Compare prototypes'}>
-                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1.0.html':'/archive/mindful-journal-1.0.html'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
+                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1-0/':'/archive/mindful-journal-1-0/'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
                     <External className="button primary" href={projects.find(p=>p.style===activeCase).url} label={lang==='de'?'Live-Demo 2.0 (öffnet sich in einem neuen Tab)':'Live demo 2.0 (opens in a new tab)'}>{lang==='de'?'Live-Demo 2.0':'Live demo 2.0'}</External>
                   </div>
                 </>}
