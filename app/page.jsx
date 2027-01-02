@@ -172,7 +172,7 @@ const caseStudies = {
               "Understand the connection between learning content and everyday action.",
               "Experience the app as supportive rather than as additional pressure."
             ],
-            "after": "Health in Minutes is a personal project. I’m not planning a commercial launch. For real-world use, more extensive user testing and a professional review of the health content would be important, among other steps."
+            "after": "Health in Minutes is a personal project. I’m not planning a commercial launch. For real-world use, more extensive user testing and a professional review of the health content would be important, among other steps.\n\nIf I were to develop the product beyond the prototype, I would also analyse usage data to better understand which learning content and everyday recommendations users engage with and where they encounter difficulties. These insights could inform the prioritisation of future improvements."
           }
         ],
         [
@@ -233,7 +233,7 @@ const caseStudies = {
               "Den Zusammenhang zwischen Lerninhalten und praktischer Umsetzung verstehen.",
               "Die Anwendung als unterstützend und nicht als zusätzlichen Leistungsdruck wahrnehmen."
             ],
-            "after": "Health in Minutes ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für einen tatsächlichen Einsatz wären unter anderem umfangreichere Nutzertests und eine fachliche Prüfung der Gesundheitsinhalte wichtig."
+            "after": "Health in Minutes ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für einen tatsächlichen Einsatz wären unter anderem umfangreichere Nutzertests und eine fachliche Prüfung der Gesundheitsinhalte wichtig.\n\nBei einer Weiterentwicklung über den Prototyp hinaus würde ich zusätzlich Nutzungsdaten analysieren, um besser zu verstehen, welche Lerninhalte und Alltagsempfehlungen angenommen werden und wo mögliche Hürden in der Nutzung bestehen. Diese Erkenntnisse könnten als Grundlage für die Priorisierung weiterer Verbesserungen dienen."
           }
         ],
         [
@@ -300,7 +300,7 @@ const caseStudies = {
               "Can use the review to see which needs they have recorded.",
               "Experience the application as helpful rather than as another task in everyday life."
             ],
-            "after": "Mindful Journal is a personal project. I’m not planning a commercial launch. For use with real personal data, more extensive user testing, data protection, secure storage, further accessibility testing and a professional review of the content would be important."
+            "after": "Mindful Journal is a personal project. I’m not planning a commercial launch. For use with real personal data, more extensive user testing, data protection, secure storage, further accessibility testing and a professional review of the content would be important.\n\nIf I were to develop the product beyond the prototype, I would complement qualitative user testing with privacy-conscious product analytics that collect as little data as possible. This could help me understand which features are used in everyday life and where users stop, without analysing personal journal entries."
           }
         ],
         [
@@ -365,7 +365,7 @@ const caseStudies = {
               "Im Rückblick nachvollziehen können, welche Bedürfnisse sie bereits festgehalten haben.",
               "Die Anwendung als hilfreich und nicht als zusätzliche Aufgabe im Alltag empfinden."
             ],
-            "after": "Mindful Journal ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für eine Nutzung mit echten persönlichen Daten wären unter anderem umfangreichere Nutzertests, Datenschutz, sichere Speicherung, weitere Barrierefreiheitstests und eine fachliche Prüfung der Inhalte wichtig."
+            "after": "Mindful Journal ist ein persönliches Projekt. Ein Marktstart ist nicht geplant. Für eine Nutzung mit echten persönlichen Daten wären unter anderem umfangreichere Nutzertests, Datenschutz, sichere Speicherung, weitere Barrierefreiheitstests und eine fachliche Prüfung der Inhalte wichtig.\n\nWürde ich das Produkt über den Prototyp hinaus weiterentwickeln, würde ich neben qualitativen Nutzertests auch datensparsame Produktanalysen einsetzen. So ließe sich besser nachvollziehen, welche Funktionen im Alltag genutzt werden und an welchen Stellen Nutzer abbrechen, ohne persönliche Journaleinträge auszuwerten."
           }
         ],
         [
