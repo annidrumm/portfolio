@@ -72,18 +72,19 @@ const projects = [
       "de": "Minimalistisches Recipe-Search-Cover mit drei illustrierten Rezeptkarten, Zubereitungszeiten und Zutatenansicht"
     },
     "type": {
-      "en": "Personal development project",
-      "de": "Eigenes Entwicklungsprojekt"
+      "en": "Product Discovery · Personal project",
+      "de": "Product Discovery · Persönliches Projekt"
     },
     "description": {
-      "de": "Eine responsive Webanwendung zur Rezeptsuche. Bei der Entwicklung lag mein Fokus darauf, externe Rezeptdaten übersichtlich und nutzerfreundlich aufzubereiten.",
-      "en": "A responsive web application for finding recipes. My focus was on presenting external recipe data in a clear, user-friendly way."
+      "de": "Wie finden Menschen möglichst unkompliziert ein passendes Rezept? Aus meiner ursprünglichen Rezeptsuche entstand die Frage, ob ein spielerischer Ansatz wirklich einen Mehrwert gegenüber der direkten Suche bietet.",
+      "en": "How can people find a suitable recipe with as little effort as possible? My original recipe search led me to explore whether a more playful approach really adds value over direct search."
     },
     "stack": [
-      "Frontend Development",
+      "Product Discovery",
+      "Prioritisation",
+      "UX/UI",
       "React",
-      "REST API",
-      "Responsive Design"
+      "REST API"
     ],
     "url": "https://daily-recipe-search.vercel.app/",
     "repo": "https://github.com/annidrumm/recipe-api",
@@ -99,15 +100,16 @@ const projects = [
       "de": "Illustriertes Influencer-Finder-Cover mit Start- und Creator-Suchansicht vor violettem Hintergrund"
     },
     "type": {
-      "en": "Final project in software development · 2020",
-      "de": "Abschlussprojekt Softwareentwicklung · 2020"
+      "en": "Product Concept & UX/UI",
+      "de": "Produktkonzept & UX/UI"
     },
     "description": {
-      "de": "Eine Mobile-First-Anwendung, die Marken bei der Suche nach passenden Creatorn unterstützt. Das Projekt entstand während meiner Weiterbildung zur Softwareentwicklerin – von der ersten Produktidee über das Design bis zur technischen Umsetzung. Später habe ich es weiterentwickelt.",
-      "en": "A mobile-first application that helps brands discover relevant creators. I developed it during my software development training, from the initial product idea through design to implementation, and refined it later on."
+      "de": "Wie können Marken passende Creator finden und eine Auswahl für später zusammenstellen? Influencer Finder verbindet die Suche mit Filtern, Favoriten und einer eigenen Profilansicht.",
+      "en": "How can brands find relevant creators and keep a shortlist for later? Influencer Finder combines search with filters, favourites and a personal profile."
     },
     "stack": [
       "Product Concept",
+      "Product Management",
       "Frontend Development",
       "Mobile First",
       "UX/UI",
@@ -123,6 +125,8 @@ const projects = [
 ];
 
 const caseStudies = {
+"recipe":{"de":{"title":"Recipe Search","intro":"Schnell ein passendes Rezept finden – oder sich inspirieren lassen?","status":"Interaktiver Prototyp 1.1 · Discovery-Konzept","sections":[["Ausgangspunkt","Recipe Search entstand 2020 als kleines Frontend-Projekt, mit dem ich mich mit der Nutzung einer externen API in React beschäftigt habe. 2026 habe ich die Anwendung KI-gestützt weiterentwickelt, die Rezeptdatenquelle gewechselt und das Design überarbeitet. Die ursprüngliche Idee blieb dabei erhalten."],["Was ich herausfinden wollte","Bei der Weiterentwicklung habe ich mir die Frage gestellt, ob Menschen nicht nur gezielt nach Rezepten suchen, sondern sich auch von passenden Vorschlägen inspirieren lassen möchten."],["Eine alternative Idee","In einem ersten visuellen Entwurf können Nutzer ihre Vorlieben festlegen, passende Rezepte einzeln durchstöbern, Zutaten und Zubereitung ansehen und interessante Ideen per Wischgeste oder Button speichern. Gespeicherte Rezepte sind in einer Sammlung verfügbar und können bei Bedarf wieder in den Rezeptstapel zurückgelegt werden."],["Meine Produktentscheidung","Je länger ich mich mit der Idee beschäftigt habe, desto mehr habe ich mich gefragt, welchen Mehrwert sie im Vergleich zur bestehenden Suche bietet. Wer bereits weiß, wonach er sucht, kommt mit einem einzigen Suchfeld direkt zu mehreren Rezepten. Eine Vorauswahl und das Durchblättern einzelner Karten würden diesen Weg verlängern.\n\nDeshalb habe ich mich vorerst bewusst gegen die Umsetzung entschieden. Für Menschen, die noch nicht wissen, was sie kochen möchten, könnte der Ansatz trotzdem interessant sein. Ich würde ihn zunächst als optionale Ergänzung zur Suche betrachten, nicht als Ersatz."],["Nächste Schritte","Falls ich die Idee weiterverfolge, würde ich zunächst mit ein bis drei Personen ausprobieren, in welchen Situationen sie lieber suchen oder stöbern. Entscheidend wäre für mich, ob sie schneller oder einfacher ein Rezept finden, das sie tatsächlich kochen möchten. Bei einer Weiterentwicklung mit echten Nutzungsdaten ließe sich das zusätzlich anhand der Suchwege und der Zeit bis zur Rezeptauswahl untersuchen."],["Mein Beitrag","Eigenständige Entwicklung, Produktreflexion, UX/UI-Konzept und Priorisierung einer möglichen Weiterentwicklung."],["Zum Prototyp","Die Live-Demo zeigt die bestehende Rezeptsuche in Version 1.1. Der Discovery-Entwurf ist eine visuelle Konzeptstudie und wurde nicht implementiert oder mit Nutzern validiert. Die Beispieldaten von DummyJSON sind nicht als verlässliche Grundlage für Allergiefilter ausgelegt."]]},"en":{"title":"Recipe Search","intro":"Find a suitable recipe quickly – or discover something new?","status":"Interactive prototype 1.1 · Discovery concept","sections":[["Starting point","Recipe Search began in 2020 as a small frontend project to explore working with an external API in React. In 2026, I revisited the application with AI support, changed the recipe data source and refined the design while keeping the original idea."],["What I wanted to find out","As I thought about developing the product further, I began to wonder whether people might want to discover new ideas as well as search for specific recipes."],["An alternative idea","In an initial visual concept, users can set preferences, browse matching recipes one at a time, view ingredients and instructions, and save interesting ideas with a swipe or a button. Saved recipes are available in a collection and can be returned to the card stack if needed."],["My product decision","The more I explored this idea, the more I questioned what it added to the existing search. When people already know what they are looking for, one search field leads directly to several recipes. Setting preferences and browsing individual cards would make that journey longer.\n\nI therefore decided not to implement the concept for now. It could still be useful for people who are unsure what to cook. I would consider it an optional addition to search rather than a replacement."],["Next steps","If I explored the idea further, I would first try it with one to three people to understand when they prefer searching or browsing. I would be interested in whether they find a recipe they actually want to cook more quickly or easily. With real usage data, I could also examine search journeys and time to recipe selection."],["My contribution","Independent development, product reflection, UX/UI concept and prioritisation of a possible next iteration."],["About the prototype","The live demo shows the existing recipe search in version 1.1. The discovery concept is a visual exploration; it has not been implemented or validated with users. DummyJSON sample data is not designed to support reliable allergy filtering."]]}},"influencer":{"de":{"title":"Influencer Finder","intro":"Von der Suche zur eigenen Creator-Auswahl.","status":"Interaktiver Prototyp 1.1","sections":[["Ausgangspunkt","Influencer Finder entstand 2020 als mein Abschlussprojekt während meiner Weiterbildung zur Softwareentwicklerin bei neuefische. Schon damals interessierte mich nicht nur die technische Umsetzung, sondern auch, wie eine digitale Anwendung aufgebaut sein muss, damit Menschen sie gut nutzen können."],["Die Produktidee","Ich wollte Marken dabei unterstützen, passende Creator zu finden. Statt einzelne Profile immer wieder neu suchen zu müssen, können sie ihre Suche eingrenzen und interessante Profile in einer Favoritenliste sammeln."],["Von der Idee zur Weiterentwicklung","Ich habe das Projekt von der ersten Idee über das Design bis zur Frontend-Entwicklung selbst umgesetzt. 2026 habe ich es KI-gestützt erneut aufgegriffen und Benutzeroberfläche, Bedienbarkeit und Performance überarbeitet, ohne das ursprüngliche Konzept zu verändern.\n\nSuch- und Filtereinstellungen bleiben beim Zurückkehren zur Ergebnisliste erhalten. Favoriten und das eigene Profil werden lokal gespeichert."],["Mein Beitrag","Eigenständige Produktidee, UX/UI-Design, Frontend-Entwicklung und spätere iterative Weiterentwicklung."],["Zum Prototyp","Version 1.1 demonstriert die Suche, Favoriten und Profilverwaltung anhand fiktiver Creator-Daten. Es handelt sich nicht um eine produktive Vermittlungsplattform."]]},"en":{"title":"Influencer Finder","intro":"From discovery to your own creator shortlist.","status":"Interactive prototype 1.1","sections":[["Starting point","Influencer Finder began in 2020 as my final project during my software development training at neuefische. Even then, I was interested not only in implementation, but also in how digital applications can be designed to work well for people."],["The product idea","I wanted to help brands find relevant creators. Instead of repeatedly looking for individual profiles, they can narrow their search and keep interesting profiles in a shortlist."],["From idea to iteration","I developed the project myself from the initial idea through design and frontend implementation. In 2026, I revisited it with AI support and refined the interface, usability and performance while preserving the original concept.\n\nSearch and filter settings are preserved when returning to the results. Favourites and the personal profile are stored locally."],["My contribution","Independent product idea, UX/UI design, frontend development and later iterative refinement."],["About the prototype","Version 1.1 demonstrates search, favourites and profile management using fictional creator data. It is not a live creator marketplace."]]}},
+
   "health": {
     "en": {
       "title": "Health in Minutes",
@@ -393,7 +397,7 @@ const copy = {
     "aboutLink": "A little about me",
     "location": "Hamburg, Germany",
     "projectsLabel": "Selected work",
-    "projectsLead": "My own product ideas, developed from the initial concept to a digital prototype.",
+    "projectsLead": "My own product ideas and projects that I continue to develop, from the first concept to the prototype and the decisions along the way.",
     "caseLabel": "Case study",
     "closeCase": "Close case study",
     "caseType": "Personal product concept",
@@ -431,7 +435,7 @@ const copy = {
     "aboutLink": "Ein bisschen über mich",
     "location": "Hamburg, Deutschland",
     "projectsLabel": "Ausgewählte Projekte",
-    "projectsLead": "Eigene Produktideen, die ich vom ersten Gedanken bis zum digitalen Prototyp weiterentwickle.",
+    "projectsLead": "Eigene Produktideen und Projekte, die ich weiterdenke – vom ersten Konzept bis zum Prototyp und den Entscheidungen auf dem Weg dorthin.",
     "caseLabel": "Case Study",
     "closeCase": "Case Study schließen",
     "caseType": "Persönliches Produktkonzept",
@@ -476,6 +480,19 @@ function CaseBody({body}) {
     <Paragraphs text={body.after} />
   </>;
   return <Paragraphs text={body} />;
+}
+
+
+function RecipeConcept({lang}) {
+  const de=lang==='de';
+  const src='/projects/recipe-discovery-concept.webp';
+  return <figure className="recipe-concept" style={{margin:'18px 0 0'}}>
+    <External href={src} label={de?'Discovery-Entwurf in voller Größe öffnen':'Open the discovery concept at full size'}>
+      <img src={src} alt={de?'Vier mobile Ansichten: Vorlieben festlegen, Rezepte durch Wischen entdecken, Rezeptdetails ansehen und zwei gespeicherte Rezepte mit ausgefüllten Herzen.':'Four mobile screens: set preferences, swipe through recipes, view details, and two saved recipes with filled hearts.'} width={1672} height={941} loading="lazy" style={{display:'block',width:'100%',height:'auto',borderRadius:12,border:'1px solid var(--line)'}}/>
+    </External>
+    <figcaption className="comparison-note">{de?'Statischer UI-Entwurf zur Konzeptprüfung, kein interaktiver Prototyp.':'Static UI concept for exploration, not an interactive prototype.'} <External href={src}>{de?'Entwurf vergrößern':'Enlarge concept'} ↗</External></figcaption>
+    <style>{`.case-dialog.recipe :is(.case-header,.case-toolbar){background:#e2eadc}.case-dialog.influencer :is(.case-header,.case-toolbar){background:#ece8f7}`}</style>
+  </figure>;
 }
 
 export default function Portfolio() {
@@ -588,9 +605,7 @@ export default function Portfolio() {
             <h2>{t.projectsLabel}<span>.</span></h2>
             <p>{t.projectsLead}</p>
           </div>
-          <div className="projects">{renderProjects(projects.slice(0,2))}</div>
-          <h2 className="earlier-heading">{t.earlier}.</h2>
-          <div className="projects earlier-projects">{renderProjects(projects.slice(2))}</div>
+          <div className="projects">{renderProjects(projects)}</div>
         </section>
 
         <dialog ref={caseDialog} className={'case-dialog '+(activeCase||'')} aria-labelledby="case-study-title" onClose={closeCase} onClick={e=>{if(e.target===e.currentTarget)caseDialog.current?.close();}}>
@@ -606,12 +621,13 @@ export default function Portfolio() {
               </div>
               {activeStudy && <div className="case-content">
               <dl className="case-overview" aria-label={lang==='de'?'Projektübersicht':'Project overview'}>
-                <div><dt>{lang==='de'?'Status':'Status'}</dt><dd>{lang==='de'?'Interaktiver Prototyp 2.0':'Interactive prototype 2.0'}</dd></div>
+                <div><dt>{lang==='de'?'Status':'Status'}</dt><dd>{activeStudy.status || (lang==='de'?'Interaktiver Prototyp 2.0':'Interactive prototype 2.0')}</dd></div>
                 {caseContribution && <div><dt>{caseContribution[0]}</dt><dd>{caseContribution[1]}</dd></div>}
               </dl>
               {activeStudy.sections.map(([heading,body],i)=>heading===caseContribution?.[0]?null:<section className={'case-section'+(i===activeStudy.sections.length-1?' case-scope':'')} key={heading}>
                 <h3>{heading}</h3>
                 <CaseBody body={body} />
+                {activeCase==='recipe' && i===2 && <RecipeConcept lang={lang} />}
                 {activeCase==='health' && i===3 && <>
                   <div className="health-comparison">
                     <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
@@ -636,10 +652,10 @@ export default function Portfolio() {
                   </div>
                 </>}
 
-                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
+                {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{(activeCase==='recipe'?['React','REST API','CSS']:activeCase==='influencer'?['React','Styled Components','Local Storage']:['HTML','CSS','JavaScript']).map(tech=><li key={tech}>{tech}</li>)}</ul>}
               </section>)}
               <div className="case-actions">
-                <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}</External>
+                <External className="button primary" href={projects.find(p=>p.style===activeCase).url}>{t.demo}{['recipe','influencer'].includes(activeCase)?' 1.1':''}</External>
                 <External className="button secondary" href={projects.find(p=>p.style===activeCase).repo}>{t.code}</External>
               </div>
               </div>}
