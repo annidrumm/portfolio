@@ -629,7 +629,7 @@ export default function Portfolio() {
                 <CaseBody body={body} />
                 {activeCase==='recipe' && i===2 && <RecipeConcept lang={lang} />}
                 {activeCase==='influencer' && i===3 && <div className="case-actions" role="group" aria-label={lang==='de'?'Entwicklungsstände vergleichen':'Compare product iterations'}>
-                  <External className="button secondary" href="https://influencer-finder.vercel.app/">{t.demo} 1.1 · {lang==='de'?'Bisheriger Stand':'Previous version'}</External>
+                  <External className="button secondary" href="https://influencer-finder-hpfm-git-archive-v1-1-annidrumms-projects.vercel.app/">{t.demo} 1.1 · {lang==='de'?'Archiv':'Archive'}</External>
                   <External className="button primary" href={projects.find(p=>p.style==='influencer').url}>{t.demo} 1.3</External>
                 </div>}
                 {activeCase==='health' && i===3 && <>
