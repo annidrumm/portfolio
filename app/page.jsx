@@ -617,7 +617,11 @@ export default function Portfolio() {
                     <figure><img src="/projects/health-in-minutes-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version':'Illustrated cover of the first version'} width={1341} height={1173} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Gesundheitswissen':'Health knowledge'}</figcaption></figure>
                     <figure><img src="/projects/health-in-minutes-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit praktischen Impulsen':'Illustrated cover of the second version with practical ideas'} width={1341} height={1173} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Wissen & Umsetzung':'Knowledge & action'}</figcaption></figure>
                   </div>
-                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
+                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots. Die Version 1.0 ist als historischer Prototyp erhalten; lediglich die Versionsanzeige wurde nachträglich ergänzt.':'Illustrative project covers, not screenshots. Version 1.0 is preserved as an archived prototype; only the version indicator was added afterwards.'}</p>
+                  <div className="case-actions" role="group" aria-label={lang==='de'?'Prototypen vergleichen':'Compare prototypes'}>
+                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1.0.html':'/archive/mindful-journal-1.0.html'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
+                    <External className="button primary" href={projects.find(p=>p.style===activeCase).url} label={lang==='de'?'Live-Demo 2.0 (öffnet sich in einem neuen Tab)':'Live demo 2.0 (opens in a new tab)'}>{lang==='de'?'Live-Demo 2.0':'Live demo 2.0'}</External>
+                  </div>
                 </>}
 
                 {activeCase==='journal' && i===3 && <>
@@ -625,7 +629,11 @@ export default function Portfolio() {
                     <figure><img src="/projects/mindful-journal-2026.webp" alt={lang==='de'?'Illustriertes Cover der ersten Version mit Check-in und Verlauf':'Illustrated cover of the first version with check-in and overview'} width={1344} height={1170} loading="lazy" /><figcaption><strong>1.0</strong> · {lang==='de'?'Check-in & Reflexion':'Check-in & reflection'}</figcaption></figure>
                     <figure><img src="/projects/mindful-journal-v2-illustrated.webp" alt={lang==='de'?'Illustriertes Cover der zweiten Version mit Erholungsformen und Bedürfnisrückblick':'Illustrated cover of the second version with rest types and a needs review'} width={1344} height={1170} loading="lazy" /><figcaption><strong>2.0</strong> · {lang==='de'?'Bedürfnisse & Erholung':'Needs & recovery'}</figcaption></figure>
                   </div>
-                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots.':'Illustrative project covers, not screenshots.'}</p>
+                  <p className="comparison-note">{lang==='de'?'Illustrative Projektcover, keine Screenshots. Die Version 1.0 ist als historischer Prototyp erhalten; lediglich die Versionsanzeige wurde nachträglich ergänzt.':'Illustrative project covers, not screenshots. Version 1.0 is preserved as an archived prototype; only the version indicator was added afterwards.'}</p>
+                  <div className="case-actions" role="group" aria-label={lang==='de'?'Prototypen vergleichen':'Compare prototypes'}>
+                    <External className="button secondary" href={activeCase==='health'?'/archive/health-in-minutes-1.0.html':'/archive/mindful-journal-1.0.html'} label={lang==='de'?'Live-Demo 1.0 – Archiv (öffnet sich in einem neuen Tab)':'Live demo 1.0 – archive (opens in a new tab)'}>{lang==='de'?'Live-Demo 1.0':'Live demo 1.0'} · {lang==='de'?'Archiv':'Archive'}</External>
+                    <External className="button primary" href={projects.find(p=>p.style===activeCase).url} label={lang==='de'?'Live-Demo 2.0 (öffnet sich in einem neuen Tab)':'Live demo 2.0 (opens in a new tab)'}>{lang==='de'?'Live-Demo 2.0':'Live demo 2.0'}</External>
+                  </div>
                 </>}
 
                 {i===activeStudy.sections.length-1 && <ul className="case-tech" aria-label={lang==='en'?'Technologies':'Technologien'}>{['HTML', 'CSS', 'JavaScript'].map(tech=><li key={tech}>{tech}</li>)}</ul>}
