@@ -116,7 +116,7 @@ const projects = [
       "React",
       "Adobe XD"
     ],
-    "url": "https://influencer-finder-hpfm-git-niche-dis-5e0d54-annidrumms-projects.vercel.app/",
+    "url": "https://influencer-finder.vercel.app/",
     "repo": "https://github.com/annidrumm/influencer-finder",
     "style": "influencer",
     "coverWidth": 1338,
